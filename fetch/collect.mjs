@@ -171,6 +171,7 @@ async function fetchMG() {
     const first = await pageOf(cd, 1);
     if (!extra.새마을금고.month) { const m = first.match(/기준일자\s*:\s*(\d{4})-(\d{1,2})월말/); if (m) extra.새마을금고.month = `${m[1]}-${m[2].padStart(2, "0")}`; }
     const total = +(first.match(/totalRows=(\d+)/) || [])[1] || 0;
+    if (!total && cd === "001") console.error(`새마을금고 첫 페이지 이상: 길이 ${first.length}, 앞부분 ${strip(first).slice(0, 160)}`);
     const pages = Math.min(60, Math.ceil(total / 10));
     const htmls = [first, ...await pool(Array.from({ length: Math.max(0, pages - 1) }, (_, i) => i + 2), 3, pg => pageOf(cd, pg))];
     for (const h of htmls) for (const t of rowsOf(h, 7)) {

@@ -344,6 +344,13 @@
     #countdown { color: var(--accent) !important; }
     a { color: var(--accent); }
 
+    /* 2금융 업권 탭 5개: 한 줄로, 넘치면 옆으로 밀기 */
+    .board-col, .board-grid > * { min-width: 0; }
+    .sub-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; width: 100%; max-width: 100%; min-width: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .sub-tabs::-webkit-scrollbar { display: none; }
+    .sub-tab-btn { flex: 1 0 auto; white-space: nowrap; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+    .sub-tab-btn .cnt { font-size: .7rem; }
+
     /* 금리 역전 안내 */
     .expanded-item.inv { background: #FBF0ED; border-color: #F0CFC2; }
     .inv-note { margin-top: 8px; padding: 8px 10px; background: #FBF0ED; border: 1px solid #F0CFC2; border-radius: 6px; color: #9A4A30; font-size: .74rem; line-height: 1.5; }
@@ -412,7 +419,7 @@
     <!-- Mobile Selector -->
     <div class="mobile-tabs">
       <button class="mobile-tab-btn active" data-tab="tier1" onclick="setMobileTab('tier1')">1금융 은행</button>
-      <button class="mobile-tab-btn" data-tab="tier2" onclick="setMobileTab('tier2')">2금융 저축·보험·신협</button>
+      <button class="mobile-tab-btn" data-tab="tier2" onclick="setMobileTab('tier2')">2금융 농협·신협 등</button>
       <button class="mobile-tab-btn" data-tab="tier3" onclick="setMobileTab('tier3')">3금융 대부업</button>
     </div>
 
@@ -461,9 +468,11 @@
           </div>
         </div>
         <div class="sub-tabs">
-          <button class="sub-tab-btn active" data-sec="저축은행" onclick="setTier2Tab('저축은행')">저축은행<span class="cnt"></span></button>
-          <button class="sub-tab-btn" data-sec="보험" onclick="setTier2Tab('보험')">보험<span class="cnt"></span></button>
+          <button class="sub-tab-btn active" data-sec="농협" onclick="setTier2Tab('농협')">농협<span class="cnt"></span></button>
           <button class="sub-tab-btn" data-sec="신협" onclick="setTier2Tab('신협')">신협<span class="cnt"></span></button>
+          <button class="sub-tab-btn" data-sec="새마을금고" onclick="setTier2Tab('새마을금고')">새마을금고<span class="cnt"></span></button>
+          <button class="sub-tab-btn" data-sec="저축은행" onclick="setTier2Tab('저축은행')">저축은행<span class="cnt"></span></button>
+          <button class="sub-tab-btn" data-sec="보험" onclick="setTier2Tab('보험')">보험<span class="cnt"></span></button>
         </div>
         <input type="search" class="search-input" id="t2-search" placeholder="회사 이름 검색 (예: 천안, OK)" aria-label="회사 이름 검색" oninput="onSearch(this.value)">
         <table>
@@ -541,7 +550,7 @@
     const state = {
       rates: null, market: null,
       sort: { tier1: 'rate_asc', tier2: 'rate_asc' },
-      tab: 'tier1', tier2Tab: '저축은행', search: '', shownTier2: 30, expandedBank: null
+      tab: 'tier1', tier2Tab: '농협', search: '', shownTier2: 30, expandedBank: null
     };
     let timerSeconds = REFRESH_SEC;
     let lastValues = null;   // 깜빡임 비교용: data-k → 값
@@ -654,9 +663,11 @@
         cm.length > 1 && ['코픽스 신규', last(cm).newAmt, last(cm).newAmt - last(cm, 2).newAmt, true],
         cw.length > 1 && ['단기코픽스', last(cw).rate, last(cw).rate - last(cw, 2).rate, true],
         ['1금융 평균', rates.summary.bank, rates.summary.bankChg, true],
+        rates.summary.nonghyup != null && ['농협 평균', rates.summary.nonghyup, t2chg('농협'), true],
+        ['신협 평균', rates.summary.shinhyup, t2chg('신협'), true],
+        rates.summary.mg != null && ['새마을금고 평균', rates.summary.mg, t2chg('새마을금고'), true],
         ['저축은행 평균', rates.summary.savings, t2chg('저축은행'), true],
         ['보험 평균', rates.summary.insurance, t2chg('보험'), true],
-        ['신협 평균', rates.summary.shinhyup, t2chg('신협'), true],
         ...rates.bank.slice().sort((a, b) => a.rate - b.rate).map(b => [b.name, b.rate, b.chg, false]),
         ['대부업 평균', market.tier3.items[0].value, market.tier3.items[0].value - market.tier3.items[0].prev, true]
       ].filter(Boolean);
@@ -775,7 +786,12 @@
       });
       const secAvg = avgOf(rates.tier2.filter(o => o.sector === state.tier2Tab).map(o => o.avg));
       document.getElementById('t2-count').textContent = `${state.tier2Tab} ${list.length}곳 · 평균 ${fmtVal(secAvg)}`;
-      document.getElementById('t2-footnote').textContent = `금융감독원 금융상품한눈에 · 등락은 회사마다 직전에 확인한 값(${rates.tier2RefDate ? rates.tier2RefDate.slice(5) + ' 이후' : '이전'})과 비교하고, '취급 평균'과 '공시 최저'처럼 기준이 바뀐 곳은 비교하지 않아요(·). 대표금리는 지난달 실제 취급된 평균금리(낮은 상품 기준), 없으면 공시 최저금리('최저' 표시).`;
+      const mon = rates.tier2Month?.[state.tier2Tab];
+      const SRC = {
+        '농협': `농협중앙회 '농·축협 담보대출 금리현황' (아파트·가계대출, ${mon || ''}월말 기준, 지난 3개월 새로 나간 대출의 평균). 대표금리는 신용등급 전체 평균, 막대는 신용등급별 평균의 최저~최고. 지난 3개월 아파트 담보대출이 없던 조합은 빠져요.`,
+        '새마을금고': `새마을금고중앙회 '담보대출 비교공시' (아파트, ${mon || ''}월말 기준). 대표금리는 금고 평균금리, 막대는 신용등급 최고·최저 구간 금리. 직장금고(그 회사 직원만 이용)와 취급이 없던 금고는 빼고, 이름 옆 괄호는 지역이에요.`
+      };
+      document.getElementById('t2-footnote').textContent = SRC[state.tier2Tab] ? SRC[state.tier2Tab] + ` 등락은 직전에 확인한 값과 비교해요.` : `금융감독원 금융상품한눈에 · 등락은 회사마다 직전에 확인한 값(${rates.tier2RefDate ? rates.tier2RefDate.slice(5) + ' 이후' : '이전'})과 비교하고, '취급 평균'과 '공시 최저'처럼 기준이 바뀐 곳은 비교하지 않아요(·). 대표금리는 지난달 실제 취급된 평균금리(낮은 상품 기준), 없으면 공시 최저금리('최저' 표시).`;
       const shown = list.slice(0, state.shownTier2);
       const html = shown.map((o, idx) => {
         const v = rep(o), onlyMin = o.avg == null;
@@ -846,9 +862,11 @@
         { label: '한은 은행 주담대 평균', val: market.bokMortgage.value, color: 'var(--flat)' },
         { label: '1금융 은행 평균', val: rates.summary.bank, color: 'var(--teal)' },
         { label: '상호금융 (대출 전체)', val: market.mutualLoan.value, color: 'var(--purple)' },
+        { label: '농협(지역 농·축협) 평균', val: rates.summary.nonghyup, color: 'var(--purple)' },
         { label: '신협 평균', val: rates.summary.shinhyup, color: 'var(--purple)' },
-        { label: '보험 평균', val: rates.summary.insurance, color: 'var(--purple)' },
+        { label: '새마을금고 평균', val: rates.summary.mg, color: 'var(--purple)' },
         { label: '저축은행 평균', val: rates.summary.savings, color: 'var(--purple)' },
+        { label: '보험 평균', val: rates.summary.insurance, color: 'var(--purple)' },
         { label: '대부업 전체 평균', val: market.tier3.items[0].value, color: 'var(--orange)' },
         { label: '대부업 개인신용', val: market.tier3.items[1].value, color: 'var(--orange)' },
         { label: '법정 최고금리', val: 20, color: 'var(--up)' }

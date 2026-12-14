@@ -116,7 +116,90 @@ const cnt = s => tier2.filter(o => o.sector === s).length;
 // 업권마다 따로 검사 (한쪽 요청만 실패해 통째로 빠진 채 저장되는 것 방지)
 for (const [s, minN] of [["저축은행", 10], ["보험", 5], ["신협", 100]])
   if (cnt(s) < minN) throw new Error(`2금융 ${s} 행이 너무 적음 ${cnt(s)} (최소 ${minN})`);
-console.log(`2금융 저축은행 ${cnt("저축은행")} · 보험 ${cnt("보험")} · 신협 ${cnt("신협")}`);
+
+// ---------- 2금융: 지역 농·축협 (농협중앙회 '담보대출 금리현황', 아파트·가계, 매달 말 기준) ----------
+// 한 번에 몇 개씩만 동시에 요청 (사이트에 부담 안 주게)
+async function pool(items, n, fn) {
+  const out = []; let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]); } }));
+  return out;
+}
+const FORM = { ...UA, "Content-Type": "application/x-www-form-urlencoded" };
+const rowsOf = (html, minTd) => [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)]
+  .map(m => [...m[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(x => strip(x[1]))).filter(t => t.length >= minTd);
+const pos = v => (v != null && v > 0 ? v : null);
+const extra = { 농협: { items: [], month: null }, 새마을금고: { items: [], month: null } };
+
+async function fetchNonghyup() {
+  const NH = "https://www.nonghyup.com/introduce/interest";
+  const RG = ["강원", "경기", "경남", "경북", "광주", "대구", "대전", "부산", "서울", "울산", "인천", "전남", "전북", "제주", "충남", "충북"];
+  const cities = (await pool(RG, 4, async rg => {
+    const j = await (await get(`${NH}/rgnnm.do`, { method: "POST", headers: FORM, body: "rgnnm=" + encodeURIComponent(rg) })).json();
+    return (j.result || []).map(x => [rg, x.provnm]).filter(([, p]) => p);
+  })).flat();
+  const seen = new Map();
+  await pool(cities, 5, async ([rg, city]) => {
+    for (let pg = 1; pg <= 20; pg++) {
+      const body = new URLSearchParams({ pageIndex: pg, bsnDsc: "2", classify: "on", cusds: "가계", mggDsnm: "아파트", ntcTp: "대출금리", rgnnm: rg, provnm: city });
+      const html = await (await get(`${NH}/loan2.do`, { method: "POST", headers: FORM, body })).text();
+      if (!extra.농협.month) { const m = html.match(/기준일자[\s\S]{0,200}?(\d{4})\.(\d{1,2})월말/); if (m) extra.농협.month = `${m[1]}-${m[2].padStart(2, "0")}`; }
+      const rows = rowsOf(html, 10).filter(t => /농협|축협|조합/.test(t[1]));
+      for (const t of rows) {
+        const bands = t.slice(4, 9).map(num).map(pos).filter(v => v != null), all = pos(num(t[9]));
+        if (all == null) continue; // 지난 3개월 아파트 담보대출 취급 없음
+        const k = t[1] + "|" + rg;
+        if (!seen.has(k)) seen.set(k, { sector: "농협", name: t[1], region: rg, min: bands.length ? Math.min(...bands) : all, max: bands.length ? Math.max(...bands) : all, avg: all });
+      }
+      if (rows.length < 10) break;
+    }
+  });
+  // 같은 이름이 다른 지역에도 있으면 지역을 붙임
+  const dup = {}; for (const o of seen.values()) dup[o.name] = (dup[o.name] || 0) + 1;
+  return [...seen.values()].map(o => ({ ...o, name: dup[o.name] > 1 ? `${o.name}(${o.region})` : o.name }));
+}
+
+// ---------- 2금융: 새마을금고 (중앙회 '담보대출 비교공시', 아파트, 매달 말 기준) ----------
+async function fetchMG() {
+  const MG = "https://www.kfcc.co.kr/mortgageInterestRates/mortgageInterestRatesList.do";
+  const SIDO = { "001": "서울", "002": "부산", "003": "대구", "004": "인천", "007": "광주전남", "008": "대전세종충남", "009": "울산경남", "011": "경기", "012": "강원", "013": "충북", "015": "전북", "017": "경북", "019": "제주" };
+  const pageOf = async (cd, pg) => {
+    const body = new URLSearchParams({ pageNo: pg, schSecurity: "01", schSotyCd: cd, schSotySigunCd: "" });
+    return (await get(MG, { method: "POST", headers: FORM, body })).text();
+  };
+  const out = [];
+  await pool(Object.keys(SIDO), 3, async cd => {
+    const first = await pageOf(cd, 1);
+    if (!extra.새마을금고.month) { const m = first.match(/기준일자\s*:\s*(\d{4})-(\d{1,2})월말/); if (m) extra.새마을금고.month = `${m[1]}-${m[2].padStart(2, "0")}`; }
+    const total = +(first.match(/totalRows=(\d+)/) || [])[1] || 0;
+    const pages = Math.min(60, Math.ceil(total / 10));
+    const htmls = [first, ...await pool(Array.from({ length: Math.max(0, pages - 1) }, (_, i) => i + 2), 3, pg => pageOf(cd, pg))];
+    for (const h of htmls) for (const t of rowsOf(h, 7)) {
+      if (/직장/.test(t[1])) continue; // 직장금고는 그 회사 직원만 이용 가능 → 뺌
+      const a = pos(num(t[4])); if (a == null) continue; // 취급 없음
+      const hi = pos(num(t[5])), lo = pos(num(t[6]));
+      const vs = [a, hi, lo].filter(v => v != null);
+      out.push({ sector: "새마을금고", name: `${t[0]}(${SIDO[cd]})`, min: Math.min(...vs), max: Math.max(...vs), avg: a });
+    }
+  });
+  // 한 금고에 상품이 여러 줄이면 평균이 가장 낮은 줄
+  const by = {}; for (const o of out) if (!by[o.name] || o.avg < by[o.name].avg) by[o.name] = o;
+  return Object.values(by);
+}
+
+for (const [sec, fn, minN] of [["농협", fetchNonghyup, 50], ["새마을금고", fetchMG, 50]]) {
+  try {
+    const items = await fn();
+    if (items.length < minN) throw new Error(`행이 너무 적음 ${items.length} (최소 ${minN})`);
+    extra[sec].items = items;
+  } catch (e) {
+    // 이번에 못 받으면 지난번 값을 그대로 둠 (전체 수집은 멈추지 않음)
+    console.error(`${sec} 실패(지난 값 유지):`, e.message);
+    extra[sec].items = (old?.tier2 || []).filter(o => o.sector === sec).map(({ sector, name, min, max, avg }) => ({ sector, name, min, max, avg }));
+    extra[sec].month = old?.tier2Month?.[sec] || null;
+  }
+  for (const o of extra[sec].items) tier2.push({ sector: o.sector, name: o.name, min: o.min, max: o.max, avg: o.avg });
+}
+console.log(`2금융 농협 ${cnt("농협")}(${extra.농협.month}) · 신협 ${cnt("신협")} · 새마을금고 ${cnt("새마을금고")}(${extra.새마을금고.month}) · 저축은행 ${cnt("저축은행")} · 보험 ${cnt("보험")}`);
 
 // ---------- 지표: COFIX (은행연합회, 월간 + 주간 단기) ----------
 let cofix = null;
@@ -159,7 +242,8 @@ for (const o of tier2) {
   if (ref) tier2Ref[k] = ref;
   o.chg = ref && ref[1] === basis && cur != null ? r2(cur - ref[0]) : null;
   o.refDate = ref ? ref[2] : null;
-  o.isNew = !!old && !prevItem;
+  // 처음 넣은 업권(농협·새마을금고 첫 수집)은 전부 '신규'로 표시하지 않음
+  o.isNew = !!old && !prevItem && (old.tier2 || []).some(x => x.sector === o.sector);
 }
 const refDates = tier2.map(o => o.refDate).filter(Boolean).sort();
 const refDate = refDates.length ? refDates[0] : null; // 가장 오래된 비교 기준일
@@ -177,6 +261,7 @@ const summary = {
   bankChg: both.length ? r2(avg(both.map(b => b.rate)) - avg(both.map(b => b.prev))) : null,
   bankChgBasis: both.length, // 등락 계산에 쓴 은행 수
   savings: sectorAvg("저축은행"), insurance: sectorAvg("보험"), shinhyup: sectorAvg("신협"),
+  nonghyup: sectorAvg("농협"), mg: sectorAvg("새마을금고"),
   bankSpark: months.slice().reverse().map(m => avg(Object.entries(m.data).filter(([n]) => !sparkSet || sparkSet.includes(n)).map(([, v]) => v.avg))),
   bankMonths: months.slice().reverse().map(m => m.month)
 };
@@ -186,7 +271,8 @@ const changed = !old || old.bankMonth !== latest.month || JSON.stringify(old.ban
 const data = {
   updated: changed ? today : (old.updated || today), checked: today,
   bankMonth: latest.month, bankPrevMonth: prev.month,
-  summary, cofix, bank, tier2, tier2Ref, tier2RefDate: refDate, bankHistory: hist
+  summary, cofix, bank, tier2, tier2Ref, tier2RefDate: refDate,
+  tier2Month: { 농협: extra.농협.month, 새마을금고: extra.새마을금고.month }, bankHistory: hist
 };
 mkdirSync(dirname(target), { recursive: true });
 writeFileSync(target, JSON.stringify(data, null, 1));

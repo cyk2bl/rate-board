@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "checked": "2026-12-21",
+ "updated": "2026-12-22",
+ "checked": "2026-12-22",
  "bankMonth": "2026-11",
  "bankPrevMonth": "2026-10",
  "summary": {
@@ -8,9 +8,9 @@
   "bankPrev": 5.01,
   "bankChg": 0.06,
   "bankChgBasis": 16,
-  "savings": 6.04,
-  "insurance": 6.14,
-  "shinhyup": 5.34,
+  "savings": 6.19,
+  "insurance": 6.05,
+  "shinhyup": 5.4,
   "nonghyup": 5.18,
   "mg": 5.25,
   "bankSpark": [
@@ -698,23 +698,23 @@
   },
   {
    "sector": "신협",
-   "name": "관악신협",
-   "min": 3.4,
-   "max": 5.2,
-   "avg": 3.72,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "name": "영광함평신협",
+   "min": 3.8,
+   "max": 5.7,
+   "avg": 3.8,
+   "chg": -1.53,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "청주성동신협",
-   "min": 3.9,
-   "max": 3.9,
-   "avg": 3.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "name": "부산거제신협",
+   "min": 3.85,
+   "max": 3.85,
+   "avg": 3.85,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -734,6 +734,16 @@
    "avg": null,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "밀알신협",
+   "min": 4,
+   "max": 4,
+   "avg": 4,
+   "chg": -1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -777,31 +787,11 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "광희신협",
-   "min": 4.2,
-   "max": 4.2,
-   "avg": 4.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "충북낙농농협",
    "min": 4.21,
    "max": 4.21,
    "avg": 4.21,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "제주중앙신협",
-   "min": 4.24,
-   "max": 4.24,
-   "avg": 4.24,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -834,6 +824,26 @@
    "avg": 4.28,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "부산항운노조신협",
+   "min": 4.2,
+   "max": 4.3,
+   "avg": 4.29,
+   "chg": -0.08,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "솔브레인저축은행",
+   "min": 4.3,
+   "max": 14.3,
+   "avg": null,
+   "chg": null,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -887,6 +897,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "용안신협",
+   "min": 4.33,
+   "max": 4.33,
+   "avg": 4.33,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
    "sector": "농협",
    "name": "풍기농협",
    "min": 4.3,
@@ -914,6 +934,16 @@
    "avg": 4.34,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "대명상호저축은행",
+   "min": 4.35,
+   "max": 13.79,
+   "avg": null,
+   "chg": null,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -947,26 +977,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "부산항운노조신협",
-   "min": 4.3,
-   "max": 4.5,
-   "avg": 4.37,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "홍천신협",
-   "min": 4.25,
-   "max": 4.63,
-   "avg": 4.37,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "계룡농협",
    "min": 4.3,
@@ -975,6 +985,16 @@
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "승학신협",
+   "min": 4.1,
+   "max": 5.7,
+   "avg": 4.39,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -1167,6 +1187,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "홍천신협",
+   "min": 4.45,
+   "max": 4.45,
+   "avg": 4.45,
+   "chg": 0.08,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "범서농협",
    "min": 4.4,
@@ -1228,16 +1258,6 @@
   },
   {
    "sector": "신협",
-   "name": "이천신협",
-   "min": 4.5,
-   "max": 4.5,
-   "avg": 4.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
    "name": "반월신협",
    "min": 4.5,
    "max": 4.5,
@@ -1248,23 +1268,13 @@
   },
   {
    "sector": "신협",
-   "name": "만수중앙신협",
+   "name": "신대산신협",
    "min": 4.5,
    "max": 4.5,
    "avg": 4.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "장성신협",
-   "min": 4.4,
-   "max": 5,
-   "avg": 4.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -1427,16 +1437,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "평택성동신협",
-   "min": 3.6,
-   "max": 5.49,
-   "avg": 4.51,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "서부농협(대전)",
    "min": 4.5,
@@ -1464,6 +1464,16 @@
    "avg": 4.51,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "전주개인택시신협",
+   "min": 4.32,
+   "max": 4.72,
+   "avg": 4.52,
+   "chg": -0.15,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -1504,6 +1514,16 @@
    "avg": 4.52,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "하나신협",
+   "min": 4.53,
+   "max": 4.53,
+   "avg": 4.53,
+   "chg": -0.93,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -1554,6 +1574,16 @@
    "avg": 4.54,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "제천남부신협",
+   "min": 4.3,
+   "max": 4.8,
+   "avg": 4.55,
+   "chg": -0.74,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -1624,6 +1654,36 @@
    "avg": 4.55,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "청양신협",
+   "min": 4.5,
+   "max": 4.9,
+   "avg": 4.56,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "전남대학교신협",
+   "min": 4.56,
+   "max": 4.56,
+   "avg": 4.56,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "영주영남신협",
+   "min": 4.4,
+   "max": 5.5,
+   "avg": 4.56,
+   "chg": -0.68,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -1707,6 +1767,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "장성신협",
+   "min": 4.4,
+   "max": 5.7,
+   "avg": 4.58,
+   "chg": 0.08,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "북서울농협",
    "min": 4.56,
@@ -1734,6 +1804,16 @@
    "avg": 4.58,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "가평신협",
+   "min": 4.59,
+   "max": 4.59,
+   "avg": 4.59,
+   "chg": -0.48,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -1767,26 +1847,6 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "IBK저축은행",
-   "min": 4.6,
-   "max": 6.9,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "북서울신협",
-   "min": 4.6,
-   "max": 4.6,
-   "avg": 4.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "신협",
    "name": "계산신협",
    "min": 4.6,
@@ -1795,6 +1855,26 @@
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "서산신협",
+   "min": 4.56,
+   "max": 4.63,
+   "avg": 4.6,
+   "chg": -0.79,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "달성대건신협",
+   "min": 4.6,
+   "max": 4.6,
+   "avg": 4.6,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -1987,24 +2067,24 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "천안중앙신협",
-   "min": 4.5,
-   "max": 5.8,
-   "avg": 4.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "sector": "저축은행",
+   "name": "IBK저축은행",
+   "min": 4.62,
+   "max": 6.92,
+   "avg": null,
+   "chg": 0.02,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "비사벌신협",
-   "min": 4.62,
-   "max": 4.62,
+   "name": "동광주신용협동조합신협",
+   "min": 4.6,
+   "max": 5.3,
    "avg": 4.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -2022,16 +2102,6 @@
    "min": 4.62,
    "max": 4.62,
    "avg": 4.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광혜원신협",
-   "min": 4.49,
-   "max": 6.2,
-   "avg": 4.63,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -2157,16 +2227,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "해운대신협",
-   "min": 4.6,
-   "max": 4.7,
-   "avg": 4.66,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "경북대구낙농농협",
    "min": 4.62,
@@ -2178,12 +2238,12 @@
   },
   {
    "sector": "신협",
-   "name": "전주개인택시신협",
-   "min": 4.67,
-   "max": 4.67,
+   "name": "광주문화신협",
+   "min": 4.6,
+   "max": 5.2,
    "avg": 4.67,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.13,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -2338,42 +2398,12 @@
   },
   {
    "sector": "신협",
-   "name": "무학교회신협",
+   "name": "고한신협",
    "min": 4.7,
    "max": 4.7,
    "avg": 4.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "성모신협",
-   "min": 4.7,
-   "max": 4.7,
-   "avg": 4.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "매포신협",
-   "min": 4.7,
-   "max": 4.7,
-   "avg": 4.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "둔산신협",
-   "min": 4.7,
-   "max": 4.7,
-   "avg": 4.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.94,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -2627,16 +2657,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "구포신협",
-   "min": 4.7,
-   "max": 4.8,
-   "avg": 4.72,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "새마을금고",
    "name": "광진중앙(서울)",
    "min": 4.72,
@@ -2664,6 +2684,16 @@
    "avg": 4.72,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "경기시흥신협",
+   "min": 4.7,
+   "max": 4.9,
+   "avg": 4.73,
+   "chg": -0.02,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -2708,12 +2738,12 @@
   },
   {
    "sector": "신협",
-   "name": "금정신협",
-   "min": 4.5,
-   "max": 5.53,
+   "name": "대사신협",
+   "min": 4.7,
+   "max": 4.8,
    "avg": 4.74,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -2752,26 +2782,6 @@
    "min": 4.71,
    "max": 5.02,
    "avg": 4.74,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "경기시흥신협",
-   "min": 4.7,
-   "max": 4.9,
-   "avg": 4.75,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "서산해누리신협",
-   "min": 4.58,
-   "max": 4.9,
-   "avg": 4.75,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -2958,23 +2968,13 @@
   },
   {
    "sector": "신협",
-   "name": "안산신협",
+   "name": "원광중앙신협",
    "min": 4.5,
-   "max": 4.9,
+   "max": 5.8,
    "avg": 4.77,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "녹동신협",
-   "min": 4.77,
-   "max": 4.77,
-   "avg": 4.77,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -2992,16 +2992,6 @@
    "min": 4.62,
    "max": 5.2,
    "avg": 4.77,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "태종대신협",
-   "min": 4.78,
-   "max": 4.78,
-   "avg": 4.78,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -3077,26 +3067,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "구남신협",
-   "min": 4.55,
-   "max": 5,
-   "avg": 4.79,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "미리벌신협",
-   "min": 4.7,
-   "max": 4.9,
-   "avg": 4.79,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "오산농협",
    "min": 4.78,
@@ -3128,53 +3098,43 @@
   },
   {
    "sector": "신협",
-   "name": "서울치과의사신협",
+   "name": "면곡신협",
    "min": 4.8,
    "max": 4.8,
    "avg": 4.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "부산시약사신협",
+   "name": "부산항신협",
    "min": 4.8,
    "max": 4.8,
    "avg": 4.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "남부신협",
+   "name": "소래신협",
    "min": 4.8,
    "max": 4.8,
    "avg": 4.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "대전충남치과의사신협",
+   "name": "광주YWCA신협",
    "min": 4.8,
    "max": 4.8,
    "avg": 4.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주문화신협",
-   "min": 4.6,
-   "max": 5.6,
-   "avg": 4.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
@@ -3258,16 +3218,6 @@
   },
   {
    "sector": "농협",
-   "name": "정읍원예농협",
-   "min": 4.8,
-   "max": 4.8,
-   "avg": 4.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "농협",
    "name": "금마농협(전북)",
    "min": 4.8,
    "max": 4.8,
@@ -3279,6 +3229,16 @@
   {
    "sector": "농협",
    "name": "서익산농협",
+   "min": 4.8,
+   "max": 4.8,
+   "avg": 4.8,
+   "chg": 0,
+   "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "농협",
+   "name": "정읍원예농협",
    "min": 4.8,
    "max": 4.8,
    "avg": 4.8,
@@ -3378,9 +3338,9 @@
   },
   {
    "sector": "농협",
-   "name": "군자농협",
-   "min": 4.7,
-   "max": 6.16,
+   "name": "북시흥농협",
+   "min": 4.75,
+   "max": 5.01,
    "avg": 4.81,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -3388,9 +3348,9 @@
   },
   {
    "sector": "농협",
-   "name": "북시흥농협",
-   "min": 4.75,
-   "max": 5.01,
+   "name": "군자농협",
+   "min": 4.7,
+   "max": 6.16,
    "avg": 4.81,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -3464,6 +3424,16 @@
    "avg": 4.81,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "성암신협",
+   "min": 4.3,
+   "max": 5.7,
+   "avg": 4.82,
+   "chg": -0.68,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -3542,16 +3512,6 @@
    "min": 4.82,
    "max": 4.82,
    "avg": 4.82,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "장승포신협",
-   "min": 4.83,
-   "max": 4.83,
-   "avg": 4.83,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -3668,12 +3628,32 @@
   },
   {
    "sector": "신협",
-   "name": "신탄제일신협",
+   "name": "해운대신협",
+   "min": 4.4,
+   "max": 5.2,
+   "avg": 4.84,
+   "chg": 0.18,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "북광주신협",
+   "min": 4.49,
+   "max": 5.5,
+   "avg": 4.84,
+   "chg": -0.56,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "광주미래신협",
    "min": 4.8,
    "max": 4.9,
    "avg": 4.84,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.23,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -3857,26 +3837,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "대사신협",
-   "min": 4.86,
-   "max": 4.86,
-   "avg": 4.86,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "남광주신협",
-   "min": 4.65,
-   "max": 5.2,
-   "avg": 4.86,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "부천농협",
    "min": 4.82,
@@ -3927,13 +3887,23 @@
    "isNew": false
   },
   {
+   "sector": "보험",
+   "name": "동양생명",
+   "min": 4.87,
+   "max": 4.87,
+   "avg": null,
+   "chg": -0.18,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "신협",
-   "name": "삼척신협",
-   "min": 4.74,
-   "max": 4.95,
+   "name": "가나안신협",
+   "min": 4.47,
+   "max": 5.1,
    "avg": 4.87,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.18,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -3997,6 +3967,26 @@
    "isNew": false
   },
   {
+   "sector": "보험",
+   "name": "에이비엘생명",
+   "min": 4.88,
+   "max": 6.18,
+   "avg": null,
+   "chg": -0.2,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "태종대신협",
+   "min": 4.88,
+   "max": 4.88,
+   "avg": 4.88,
+   "chg": 0.1,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "상동농협",
    "min": 4.73,
@@ -4024,6 +4014,16 @@
    "avg": 4.88,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "구남신협",
+   "min": 4.7,
+   "max": 5.1,
+   "avg": 4.89,
+   "chg": 0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -4138,26 +4138,6 @@
   },
   {
    "sector": "신협",
-   "name": "신정신협",
-   "min": 4.9,
-   "max": 4.9,
-   "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "부산진신협",
-   "min": 4.8,
-   "max": 5.2,
-   "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
    "name": "김포한강신협",
    "min": 4.9,
    "max": 4.9,
@@ -4168,52 +4148,32 @@
   },
   {
    "sector": "신협",
-   "name": "향수신협",
-   "min": 4.9,
-   "max": 4.9,
+   "name": "전주상진신협",
+   "min": 4.8,
+   "max": 5.3,
    "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.18,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "양동행복신협",
+   "name": "조선대학교신협",
    "min": 4.9,
    "max": 4.9,
    "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "서광신협",
+   "name": "안강신협",
    "min": 4.9,
    "max": 4.9,
    "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대동신협",
-   "min": 4.9,
-   "max": 4.9,
-   "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "포산신협",
-   "min": 4.9,
-   "max": 4.9,
-   "avg": 4.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.3,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -4248,7 +4208,7 @@
   },
   {
    "sector": "농협",
-   "name": "화원농협",
+   "name": "신포항농협",
    "min": 4.9,
    "max": 4.9,
    "avg": 4.9,
@@ -4258,7 +4218,7 @@
   },
   {
    "sector": "농협",
-   "name": "신포항농협",
+   "name": "화원농협",
    "min": 4.9,
    "max": 4.9,
    "avg": 4.9,
@@ -4487,16 +4447,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "달월신협",
-   "min": 4.9,
-   "max": 5,
-   "avg": 4.91,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "춘천철원화천양구축산농협",
    "min": 4.75,
@@ -4578,12 +4528,12 @@
   },
   {
    "sector": "신협",
-   "name": "북동신협",
-   "min": 4.8,
-   "max": 5.5,
+   "name": "남광주신협",
+   "min": 4.85,
+   "max": 5,
    "avg": 4.92,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -4678,12 +4628,12 @@
   },
   {
    "sector": "신협",
-   "name": "예수병원신협",
-   "min": 4.93,
-   "max": 4.93,
+   "name": "중앙로신협",
+   "min": 4.8,
+   "max": 5.9,
    "avg": 4.93,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.67,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -4752,26 +4702,6 @@
    "min": 4.9,
    "max": 5,
    "avg": 4.93,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광안신협",
-   "min": 4.7,
-   "max": 5.23,
-   "avg": 4.94,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "부산원광신협",
-   "min": 4.1,
-   "max": 5.7,
-   "avg": 4.94,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -4848,22 +4778,32 @@
   },
   {
    "sector": "신협",
-   "name": "부산성의신협",
-   "min": 4.55,
-   "max": 6,
+   "name": "예산신우신협",
+   "min": 4.9,
+   "max": 5.3,
    "avg": 4.95,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.05,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "부민신협",
+   "name": "부여신협",
    "min": 4.95,
    "max": 4.95,
    "avg": 4.95,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.68,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "둔산신협",
+   "min": 4.95,
+   "max": 4.95,
+   "avg": 4.95,
+   "chg": 0.25,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -4978,22 +4918,12 @@
   },
   {
    "sector": "신협",
-   "name": "삼양신협",
+   "name": "구포신협",
    "min": 4.8,
-   "max": 6.1,
+   "max": 5.2,
    "avg": 4.96,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "충주야현신협",
-   "min": 4.71,
-   "max": 5.43,
-   "avg": 4.96,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.24,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -5138,22 +5068,12 @@
   },
   {
    "sector": "신협",
-   "name": "가톨릭춘천신협",
-   "min": 4.69,
-   "max": 5.4,
+   "name": "응암동천주교회신협",
+   "min": 4.97,
+   "max": 4.97,
    "avg": 4.97,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "목포대성신협",
-   "min": 4.9,
-   "max": 5.7,
-   "avg": 4.97,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -5214,6 +5134,16 @@
    "avg": 4.97,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "상록신협",
+   "min": 4.9,
+   "max": 5.3,
+   "avg": 4.98,
+   "chg": -0.42,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -5378,50 +5308,10 @@
   },
   {
    "sector": "저축은행",
-   "name": "유안타저축은행",
-   "min": 5,
-   "max": 5,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
-   "name": "흥국저축은행",
-   "min": 5,
-   "max": 8.56,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
-   "name": "대백저축은행",
-   "min": 5,
-   "max": 8.8,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
    "name": "대원저축은행",
    "min": 5,
    "max": 10,
    "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
-   "name": "솔브레인저축은행",
-   "min": 4.3,
-   "max": 14.3,
-   "avg": 5,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -5438,107 +5328,107 @@
   },
   {
    "sector": "신협",
-   "name": "안산제일신협",
+   "name": "의왕신협",
    "min": 5,
    "max": 5,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.27,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "남부천신협",
-   "min": 5,
-   "max": 5,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "서청주신협",
-   "min": 5,
-   "max": 5,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "남청주신협",
+   "name": "가톨릭춘천신협",
    "min": 4.9,
-   "max": 5.3,
+   "max": 5.17,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.03,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "아산우리신협",
+   "name": "점진신협",
    "min": 5,
    "max": 5,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.5,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "남대전신협",
-   "min": 4.9,
-   "max": 5.2,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "예산신우신협",
+   "name": "대전한일신협",
    "min": 5,
    "max": 5,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.98,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "군산대건신협",
+   "name": "신탄제일신협",
    "min": 5,
    "max": 5,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.16,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "송천신협",
+   "name": "노송신협",
    "min": 5,
    "max": 5,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.3,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "밀알신협",
+   "name": "전주파티마신협",
+   "min": 4.8,
+   "max": 6,
+   "avg": 5,
+   "chg": -0.11,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "해남신협",
    "min": 5,
    "max": 5,
    "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.18,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "화순신협",
+   "name": "중흥신협",
+   "min": 5,
+   "max": 5,
+   "avg": 5,
+   "chg": -0.16,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "대구한마음신협",
+   "min": 5,
+   "max": 5,
+   "avg": 5,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "농협",
+   "name": "서광농협",
    "min": 5,
    "max": 5,
    "avg": 5,
@@ -5549,16 +5439,6 @@
   {
    "sector": "농협",
    "name": "원주원예농협",
-   "min": 5,
-   "max": 5,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "농협",
-   "name": "서광농협",
    "min": 5,
    "max": 5,
    "avg": 5,
@@ -5668,16 +5548,6 @@
   },
   {
    "sector": "농협",
-   "name": "흥양농협",
-   "min": 5,
-   "max": 5,
-   "avg": 5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "농협",
    "name": "송파농협",
    "min": 5,
    "max": 5,
@@ -5688,7 +5558,7 @@
   },
   {
    "sector": "농협",
-   "name": "회천농협(전남)",
+   "name": "한국양계농협",
    "min": 5,
    "max": 5,
    "avg": 5,
@@ -5698,7 +5568,17 @@
   },
   {
    "sector": "농협",
-   "name": "한국양계농협",
+   "name": "흥양농협",
+   "min": 5,
+   "max": 5,
+   "avg": 5,
+   "chg": 0,
+   "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "농협",
+   "name": "회천농협(전남)",
    "min": 5,
    "max": 5,
    "avg": 5,
@@ -5977,6 +5857,36 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "부산성의신협",
+   "min": 4.8,
+   "max": 5.9,
+   "avg": 5.01,
+   "chg": 0.06,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "남부천신협",
+   "min": 4.7,
+   "max": 5.2,
+   "avg": 5.01,
+   "chg": 0.01,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "방림신협",
+   "min": 4.7,
+   "max": 5.3,
+   "avg": 5.01,
+   "chg": -0.03,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "예천농협",
    "min": 4.8,
@@ -6037,26 +5947,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "대구성서신협",
-   "min": 4.8,
-   "max": 5.3,
-   "avg": 5.02,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "제민신협",
-   "min": 4.9,
-   "max": 5.1,
-   "avg": 5.02,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "안산농협",
    "min": 5.01,
@@ -6088,9 +5978,9 @@
   },
   {
    "sector": "농협",
-   "name": "남동농협",
-   "min": 4.94,
-   "max": 5.34,
+   "name": "한국양토양록농협",
+   "min": 5,
+   "max": 6.55,
    "avg": 5.02,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -6098,9 +5988,9 @@
   },
   {
    "sector": "농협",
-   "name": "한국양토양록농협",
-   "min": 5,
-   "max": 6.55,
+   "name": "남동농협",
+   "min": 4.94,
+   "max": 5.34,
    "avg": 5.02,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -6178,32 +6068,32 @@
   },
   {
    "sector": "신협",
-   "name": "대방신협",
+   "name": "아산미래신협",
+   "min": 5,
+   "max": 5.1,
+   "avg": 5.03,
+   "chg": -0.21,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "순창신협",
    "min": 4.8,
-   "max": 5.3,
+   "max": 5.4,
    "avg": 5.03,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "관동신협",
+   "name": "광주개인택시신협",
    "min": 5,
    "max": 5.1,
    "avg": 5.03,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주충장신협",
-   "min": 5,
-   "max": 5.1,
-   "avg": 5.03,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6277,23 +6167,13 @@
    "isNew": false
   },
   {
-   "sector": "보험",
-   "name": "농협생명",
-   "min": 5.04,
-   "max": 6.33,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "신협",
-   "name": "방림신협",
-   "min": 4.79,
-   "max": 5.5,
+   "name": "북동신협",
+   "min": 5,
+   "max": 5.1,
    "avg": 5.04,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6427,43 +6307,13 @@
    "isNew": false
   },
   {
-   "sector": "보험",
-   "name": "동양생명",
-   "min": 5.05,
-   "max": 5.05,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "신협",
-   "name": "동작신협",
-   "min": 4.9,
-   "max": 5.5,
+   "name": "대구성서신협",
+   "min": 4.85,
+   "max": 5.17,
    "avg": 5.05,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "가나안신협",
-   "min": 4.82,
-   "max": 5.14,
-   "avg": 5.05,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "천안미소신협",
-   "min": 4.9,
-   "max": 5.2,
-   "avg": 5.05,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.03,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6578,22 +6428,22 @@
   },
   {
    "sector": "신협",
-   "name": "천안제일신협",
-   "min": 4.9,
-   "max": 5.2,
+   "name": "완도제일신협",
+   "min": 5,
+   "max": 5.4,
    "avg": 5.06,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "경남중앙신협",
+   "name": "포항신협",
    "min": 5,
-   "max": 5.2,
+   "max": 5.3,
    "avg": 5.06,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.05,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6688,62 +6538,22 @@
   },
   {
    "sector": "신협",
-   "name": "응암동천주교회신협",
-   "min": 5.07,
-   "max": 5.07,
+   "name": "광안신협",
+   "min": 4.85,
+   "max": 5.45,
    "avg": 5.07,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.13,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "가평신협",
-   "min": 5.07,
-   "max": 5.07,
+   "name": "천안제일신협",
+   "min": 4.8,
+   "max": 5.4,
    "avg": 5.07,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "연무신협",
-   "min": 5,
-   "max": 5.2,
-   "avg": 5.07,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "예산중부신협",
-   "min": 4.77,
-   "max": 5.22,
-   "avg": 5.07,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "강진신협",
-   "min": 5,
-   "max": 5.22,
-   "avg": 5.07,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주미래신협",
-   "min": 4.6,
-   "max": 6.3,
-   "avg": 5.07,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.01,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6798,42 +6608,32 @@
   },
   {
    "sector": "보험",
-   "name": "에이비엘생명",
+   "name": "농협생명",
    "min": 5.08,
-   "max": 6.38,
+   "max": 6.15,
    "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.04,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "전주상진신협",
-   "min": 4.8,
-   "max": 5.5,
-   "avg": 5.08,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주중앙신협",
-   "min": 4.95,
+   "name": "새안양신협",
+   "min": 5,
    "max": 5.4,
    "avg": 5.08,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.02,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "달구벌신협",
-   "min": 4.8,
-   "max": 6.2,
+   "name": "미리벌신협",
+   "min": 5,
+   "max": 5.1,
    "avg": 5.08,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.29,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6927,23 +6727,23 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "BNK저축은행",
-   "min": 4.92,
-   "max": 11.6,
+   "sector": "신협",
+   "name": "서산해누리신협",
+   "min": 4.6,
+   "max": 5.8,
    "avg": 5.09,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.34,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "청운신협",
-   "min": 4.9,
-   "max": 5.5,
+   "name": "샘신협",
+   "min": 5,
+   "max": 5.1,
    "avg": 5.09,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.46,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -6988,103 +6788,53 @@
   },
   {
    "sector": "신협",
-   "name": "미추홀신협",
+   "name": "부평신협",
+   "min": 4.5,
+   "max": 5.4,
+   "avg": 5.1,
+   "chg": -0.42,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "정읍애신협",
    "min": 5.1,
    "max": 5.1,
    "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "새안양신협",
-   "min": 5,
-   "max": 5.2,
+   "name": "경북오천신협",
+   "min": 5.1,
+   "max": 5.1,
    "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "계양신협",
-   "min": 4.9,
+   "name": "경남중앙신협",
+   "min": 4.8,
    "max": 5.5,
    "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.04,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "원주제일신협",
+   "name": "제주동부신협",
    "min": 5.1,
    "max": 5.1,
    "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "명성신협",
-   "min": 5.1,
-   "max": 5.1,
-   "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대전교직원신협",
-   "min": 5.1,
-   "max": 5.1,
-   "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "계림신협",
-   "min": 5.1,
-   "max": 5.1,
-   "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "조선대학교신협",
-   "min": 5.1,
-   "max": 5.1,
-   "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "영남대학교의료원신협",
-   "min": 5.1,
-   "max": 5.1,
-   "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "거제중앙신협",
-   "min": 5.1,
-   "max": 5.1,
-   "avg": 5.1,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -7138,7 +6888,7 @@
   },
   {
    "sector": "농협",
-   "name": "샘골농협",
+   "name": "낭산농협",
    "min": 5.1,
    "max": 5.1,
    "avg": 5.1,
@@ -7148,7 +6898,7 @@
   },
   {
    "sector": "농협",
-   "name": "낭산농협",
+   "name": "샘골농협",
    "min": 5.1,
    "max": 5.1,
    "avg": 5.1,
@@ -7358,52 +7108,32 @@
   },
   {
    "sector": "신협",
-   "name": "대전유성신협",
+   "name": "전주혁신신협",
+   "min": 5,
+   "max": 5.66,
+   "avg": 5.11,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "광주웨슬리신협",
+   "min": 5,
+   "max": 5.3,
+   "avg": 5.11,
+   "chg": -0.89,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "담양한빛신협",
    "min": 5.01,
-   "max": 5.12,
+   "max": 5.26,
    "avg": 5.11,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "전주파티마신협",
-   "min": 4.9,
-   "max": 5.3,
-   "avg": 5.11,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "군산해성신협",
-   "min": 5.1,
-   "max": 5.3,
-   "avg": 5.11,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "포항신협",
-   "min": 4.9,
-   "max": 5.2,
-   "avg": 5.11,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "동촌신협",
-   "min": 4.95,
-   "max": 5.3,
-   "avg": 5.11,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.04,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -7528,12 +7258,12 @@
   },
   {
    "sector": "신협",
-   "name": "부산동래신협",
-   "min": 5.1,
-   "max": 5.2,
+   "name": "양동행복신협",
+   "min": 4.9,
+   "max": 5.25,
    "avg": 5.12,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.22,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -7568,9 +7298,9 @@
   },
   {
    "sector": "농협",
-   "name": "온양농협(울산)",
-   "min": 4.88,
-   "max": 5.42,
+   "name": "서울경서농협",
+   "min": 5.04,
+   "max": 5.94,
    "avg": 5.12,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -7578,9 +7308,9 @@
   },
   {
    "sector": "농협",
-   "name": "서울경서농협",
-   "min": 5.04,
-   "max": 5.94,
+   "name": "온양농협(울산)",
+   "min": 4.88,
+   "max": 5.42,
    "avg": 5.12,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -7618,12 +7348,22 @@
   },
   {
    "sector": "신협",
-   "name": "동수원신협",
-   "min": 4.95,
-   "max": 5.3,
+   "name": "서광신협",
+   "min": 5.1,
+   "max": 5.2,
    "avg": 5.13,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.23,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "광주하남신협",
+   "min": 4.7,
+   "max": 6.2,
+   "avg": 5.13,
+   "chg": -0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -7718,22 +7458,42 @@
   },
   {
    "sector": "신협",
-   "name": "부산행복신협",
-   "min": 5.14,
-   "max": 5.14,
+   "name": "양구신협",
+   "min": 5.09,
+   "max": 5.32,
    "avg": 5.14,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "서신신협",
+   "min": 4.8,
+   "max": 5.8,
+   "avg": 5.14,
+   "chg": -0.37,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "화지산신협",
-   "min": 4.95,
-   "max": 5.43,
+   "name": "달구벌신협",
+   "min": 4.9,
+   "max": 5.65,
    "avg": 5.14,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.06,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "무학신협",
+   "min": 4.8,
+   "max": 6.4,
+   "avg": 5.14,
+   "chg": -0.69,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -7838,42 +7598,52 @@
   },
   {
    "sector": "신협",
-   "name": "충주효성신협",
+   "name": "동아대학교?병원신협",
    "min": 5.15,
    "max": 5.15,
    "avg": 5.15,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "화지산신협",
+   "min": 5.05,
+   "max": 5.41,
+   "avg": 5.15,
+   "chg": 0.01,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "서해중앙신협",
-   "min": 5.15,
-   "max": 5.15,
+   "name": "구봉신협",
+   "min": 4.9,
+   "max": 5.49,
    "avg": 5.15,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "담양한빛신협",
+   "name": "군산해성신협",
    "min": 5,
-   "max": 5.18,
+   "max": 5.7,
    "avg": 5.15,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.04,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "팔공신협",
-   "min": 5.1,
-   "max": 5.35,
+   "name": "광주우리신협",
+   "min": 5.15,
+   "max": 5.15,
    "avg": 5.15,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.11,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -7978,42 +7748,12 @@
   },
   {
    "sector": "신협",
-   "name": "송도신협",
-   "min": 5,
-   "max": 5.3,
+   "name": "창신신협",
+   "min": 4.95,
+   "max": 5.2,
    "avg": 5.16,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "북수원신협",
-   "min": 4.5,
-   "max": 6,
-   "avg": 5.16,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "구즉신협",
-   "min": 5.12,
-   "max": 5.4,
-   "avg": 5.16,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "중흥신협",
-   "min": 5.1,
-   "max": 5.3,
-   "avg": 5.16,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.13,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -8127,6 +7867,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "동부신협",
+   "min": 5,
+   "max": 5.65,
+   "avg": 5.17,
+   "chg": -0.33,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "수동농협",
    "min": 5.16,
@@ -8208,32 +7958,22 @@
   },
   {
    "sector": "신협",
-   "name": "강릉신협",
-   "min": 5,
-   "max": 5.3,
-   "avg": 5.18,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "해남신협",
-   "min": 4.8,
-   "max": 5.3,
-   "avg": 5.18,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "경북오천신협",
+   "name": "순천동부신협",
    "min": 5.1,
-   "max": 5.3,
+   "max": 5.6,
    "avg": 5.18,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "김천신협",
+   "min": 4.8,
+   "max": 6.4,
+   "avg": 5.18,
+   "chg": -0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -8302,26 +8042,6 @@
    "min": 5.06,
    "max": 5.28,
    "avg": 5.18,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "부산시중앙신협",
-   "min": 4.9,
-   "max": 5.5,
-   "avg": 5.19,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주하남신협",
-   "min": 4.8,
-   "max": 6.3,
-   "avg": 5.19,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -8398,182 +8118,92 @@
   },
   {
    "sector": "신협",
-   "name": "신목신협",
+   "name": "서서울신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "소공신협",
+   "name": "부산행복신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "청십자신협",
+   "name": "오산신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.3,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "포천제일신협",
+   "name": "남부신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "숭의신협",
+   "name": "대전우리신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "한벌신협",
+   "name": "부안신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "한우리신협",
-   "min": 4.86,
-   "max": 5.67,
+   "name": "강진신협",
+   "min": 5.13,
+   "max": 5.26,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.13,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "대전YMCA신협",
+   "name": "영암신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.36,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "김제신협",
+   "name": "안동행복신협",
    "min": 5.2,
    "max": 5.2,
    "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "이리주현신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주와이신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "완도제일신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "조성신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주원광신협",
-   "min": 4.8,
-   "max": 6,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "쌍봉신협",
-   "min": 5.1,
-   "max": 5.3,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "안강신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "감포신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "보현사신협",
-   "min": 5.2,
-   "max": 5.2,
-   "avg": 5.2,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -8858,22 +8488,42 @@
   },
   {
    "sector": "신협",
-   "name": "꿀벌신협",
-   "min": 5,
-   "max": 5.7,
+   "name": "부산시중앙신협",
+   "min": 4.6,
+   "max": 7,
    "avg": 5.21,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.02,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "회원신협",
-   "min": 4.9,
-   "max": 5.6,
+   "name": "북수원신협",
+   "min": 5,
+   "max": 6,
    "avg": 5.21,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.05,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "청주행복신협",
+   "min": 5,
+   "max": 5.5,
+   "avg": 5.21,
+   "chg": -0.16,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "예산중부신협",
+   "min": 5.21,
+   "max": 5.21,
+   "avg": 5.21,
+   "chg": 0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -8948,22 +8598,12 @@
   },
   {
    "sector": "신협",
-   "name": "대원?신협",
-   "min": 5,
-   "max": 5.5,
-   "avg": 5.22,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "보성신협",
+   "name": "홍주신협",
    "min": 5.22,
    "max": 5.22,
    "avg": 5.22,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.15,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -9098,22 +8738,22 @@
   },
   {
    "sector": "신협",
-   "name": "대전온누리신협",
-   "min": 5,
-   "max": 5.4,
+   "name": "영일만신협",
+   "min": 4.95,
+   "max": 5.9,
    "avg": 5.23,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.19,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "광주개인택시신협",
-   "min": 5,
-   "max": 5.5,
+   "name": "팔공신협",
+   "min": 4.8,
+   "max": 5.6,
    "avg": 5.23,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -9188,42 +8828,12 @@
   },
   {
    "sector": "신협",
-   "name": "부산장우신협",
-   "min": 5.08,
-   "max": 5.4,
-   "avg": 5.24,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "아산미래신협",
+   "name": "세종신협",
    "min": 5.2,
    "max": 5.3,
    "avg": 5.24,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "영주영남신협",
-   "min": 5.2,
-   "max": 5.3,
-   "avg": 5.24,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "김천신협",
-   "min": 4.8,
-   "max": 5.7,
-   "avg": 5.24,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.03,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -9248,9 +8858,9 @@
   },
   {
    "sector": "농협",
-   "name": "울산축산농협",
-   "min": 5.24,
-   "max": 5.24,
+   "name": "서울우유농협",
+   "min": 5.18,
+   "max": 5.28,
    "avg": 5.24,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -9258,9 +8868,9 @@
   },
   {
    "sector": "농협",
-   "name": "서울우유농협",
-   "min": 5.18,
-   "max": 5.28,
+   "name": "울산축산농협",
+   "min": 5.24,
+   "max": 5.24,
    "avg": 5.24,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -9335,6 +8945,26 @@
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "부산진신협",
+   "min": 5.1,
+   "max": 5.5,
+   "avg": 5.25,
+   "chg": 0.35,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "제천북부신협",
+   "min": 5.2,
+   "max": 5.3,
+   "avg": 5.25,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -9428,32 +9058,12 @@
   },
   {
    "sector": "신협",
-   "name": "이리신협",
-   "min": 5.2,
-   "max": 5.3,
+   "name": "광주중앙신협",
+   "min": 5.15,
+   "max": 5.5,
    "avg": 5.26,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주우리신협",
-   "min": 4.8,
-   "max": 5.55,
-   "avg": 5.26,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "비아신협",
-   "min": 5.2,
-   "max": 5.3,
-   "avg": 5.26,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.18,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -9538,53 +9148,23 @@
   },
   {
    "sector": "신협",
-   "name": "의왕신협",
-   "min": 4.95,
-   "max": 5.7,
-   "avg": 5.27,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "세종중앙신협",
-   "min": 5.1,
-   "max": 5.6,
-   "avg": 5.27,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "세종신협",
+   "name": "화순신협",
    "min": 5.2,
-   "max": 5.8,
+   "max": 5.3,
    "avg": 5.27,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.27,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "여산일심신협",
+   "name": "포항서부신협",
    "min": 5.2,
-   "max": 5.4,
+   "max": 5.3,
    "avg": 5.27,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주신안신협",
-   "min": 4.9,
-   "max": 5.4,
-   "avg": 5.27,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -9668,32 +9248,52 @@
   },
   {
    "sector": "신협",
-   "name": "충주에덴신협",
-   "min": 5.28,
-   "max": 5.28,
+   "name": "원당신협",
+   "min": 5.2,
+   "max": 5.38,
    "avg": 5.28,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.22,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "서령신협",
-   "min": 4.59,
-   "max": 6.55,
+   "name": "천안중앙신협",
+   "min": 5,
+   "max": 5.5,
    "avg": 5.28,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.66,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "인후신협",
-   "min": 5.1,
-   "max": 5.6,
+   "name": "대전온누리신협",
+   "min": 5.2,
+   "max": 5.5,
    "avg": 5.28,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.05,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "온누리신협",
+   "min": 5.23,
+   "max": 5.4,
+   "avg": 5.28,
+   "chg": -0.13,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "광주동부신협",
+   "min": 5.2,
+   "max": 5.5,
+   "avg": 5.28,
+   "chg": -0.32,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -9798,43 +9398,13 @@
   },
   {
    "sector": "신협",
-   "name": "창신신협",
-   "min": 5.11,
-   "max": 5.5,
+   "name": "무안남부신협",
+   "min": 5,
+   "max": 6.89,
    "avg": 5.29,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "제천남부신협",
-   "min": 5.29,
-   "max": 5.3,
-   "avg": 5.29,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "구봉신협",
-   "min": 5.01,
-   "max": 6.12,
-   "avg": 5.29,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "울산남부신협",
-   "min": 5.2,
-   "max": 5.5,
-   "avg": 5.29,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -9898,123 +9468,133 @@
   },
   {
    "sector": "신협",
-   "name": "남서울신협",
+   "name": "정락신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "청량리신협",
+   "min": 5.3,
+   "max": 5.3,
+   "avg": 5.3,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "부산원광신협",
+   "min": 5.07,
+   "max": 5.5,
+   "avg": 5.3,
+   "chg": 0.36,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "단원신협",
+   "name": "동수원신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.17,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "신탄진신협",
+   "name": "미래신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "강릉신협",
+   "min": 5.3,
+   "max": 5.3,
+   "avg": 5.3,
+   "chg": 0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "부안신협",
+   "name": "제천신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "한벌신협",
+   "min": 5.3,
+   "max": 5.3,
+   "avg": 5.3,
+   "chg": 0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "노송신협",
-   "min": 5.3,
-   "max": 5.3,
+   "name": "대전유성신협",
+   "min": 5.25,
+   "max": 5.35,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.19,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "군산반석신협",
-   "min": 5.3,
-   "max": 5.3,
+   "name": "아산신협",
+   "min": 5,
+   "max": 5.7,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.16,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "광주중부신협",
+   "name": "이리신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.04,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "목포신협",
+   "name": "광주원광신협",
    "min": 4.8,
-   "max": 5.7,
+   "max": 5.6,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "장성우리신협",
+   "name": "포항제일신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주어룡신협",
-   "min": 5.1,
-   "max": 5.7,
-   "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대경신협",
-   "min": 5.3,
-   "max": 5.3,
-   "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "안동행복신협",
-   "min": 5.3,
-   "max": 5.3,
-   "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
@@ -10028,22 +9608,22 @@
   },
   {
    "sector": "신협",
-   "name": "경남마산신협",
+   "name": "대구대건신협",
    "min": 5.3,
    "max": 5.3,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.25,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "제주신협",
-   "min": 4.9,
-   "max": 5.6,
+   "name": "제민신협",
+   "min": 5.2,
+   "max": 5.4,
    "avg": 5.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.28,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -10327,6 +9907,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "원광신협",
+   "min": 5.3,
+   "max": 5.5,
+   "avg": 5.31,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
    "sector": "농협",
    "name": "진주수곡농협",
    "min": 5.31,
@@ -10438,22 +10028,22 @@
   },
   {
    "sector": "신협",
-   "name": "새누리신협",
-   "min": 5,
-   "max": 5.5,
+   "name": "충주효성신협",
+   "min": 5.12,
+   "max": 5.58,
    "avg": 5.32,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.17,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "삼다신협",
-   "min": 5.32,
-   "max": 5.32,
+   "name": "금산신협",
+   "min": 5.2,
+   "max": 5.5,
    "avg": 5.32,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.26,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -10548,33 +10138,33 @@
   },
   {
    "sector": "신협",
-   "name": "양촌신협",
-   "min": 5.2,
-   "max": 5.43,
+   "name": "향수신협",
+   "min": 4.9,
+   "max": 5.94,
    "avg": 5.33,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.43,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "북청주신협",
+   "name": "공주동부신협",
+   "min": 5,
+   "max": 5.5,
+   "avg": 5.33,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "삼원신협",
    "min": 5.3,
-   "max": 5.5,
+   "max": 6,
    "avg": 5.33,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "영광함평신협",
-   "min": 5.2,
-   "max": 5.5,
-   "avg": 5.33,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -10639,8 +10229,8 @@
   {
    "sector": "신협",
    "name": "남천천신협",
-   "min": 4.9,
-   "max": 6,
+   "min": 5.18,
+   "max": 6.1,
    "avg": 5.34,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -10648,22 +10238,42 @@
   },
   {
    "sector": "신협",
-   "name": "북인천신협",
+   "name": "광주신안신협",
+   "min": 4.9,
+   "max": 5.8,
+   "avg": 5.34,
+   "chg": 0.07,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "화정신협",
+   "min": 5.34,
+   "max": 5.34,
+   "avg": 5.34,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "경북동부신협",
+   "min": 4.7,
+   "max": 5.8,
+   "avg": 5.34,
+   "chg": -0.19,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "대구대서신협",
    "min": 5.3,
    "max": 5.5,
    "avg": 5.34,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "전주성가신협",
-   "min": 5.3,
-   "max": 5.6,
-   "avg": 5.34,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.56,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -10727,26 +10337,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "한빛신협",
-   "min": 4.9,
-   "max": 5.8,
-   "avg": 5.35,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "여수신협",
-   "min": 5.05,
-   "max": 5.7,
-   "avg": 5.35,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "속초양양축산농협",
    "min": 5.2,
@@ -10788,9 +10378,9 @@
   },
   {
    "sector": "농협",
-   "name": "서광주농협",
-   "min": 5.3,
-   "max": 5.68,
+   "name": "장기농협",
+   "min": 5.35,
+   "max": 5.35,
    "avg": 5.35,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -10798,9 +10388,9 @@
   },
   {
    "sector": "농협",
-   "name": "장기농협",
-   "min": 5.35,
-   "max": 5.35,
+   "name": "서광주농협",
+   "min": 5.3,
+   "max": 5.68,
    "avg": 5.35,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -10869,31 +10459,71 @@
   {
    "sector": "보험",
    "name": "농협손해보험",
-   "min": 5.36,
-   "max": 6.7,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "화성제일신협",
-   "min": 5.36,
-   "max": 5.36,
+   "min": 5.23,
+   "max": 6.71,
    "avg": 5.36,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "화서신협",
+   "name": "청십자신협",
+   "min": 5.2,
+   "max": 5.8,
+   "avg": 5.36,
+   "chg": 0.16,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "원주신협",
    "min": 5.1,
-   "max": 5.55,
+   "max": 5.8,
    "avg": 5.36,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.01,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "서해중앙신협",
+   "min": 5.29,
+   "max": 5.49,
+   "avg": 5.36,
+   "chg": 0.21,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "전주성가신협",
+   "min": 5.3,
+   "max": 5.5,
+   "avg": 5.36,
+   "chg": 0.02,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "영광굴비골신협",
+   "min": 5.2,
+   "max": 5.5,
+   "avg": 5.36,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "화원신협",
+   "min": 5.3,
+   "max": 5.7,
+   "avg": 5.36,
+   "chg": -0.63,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11028,33 +10658,33 @@
   },
   {
    "sector": "신협",
-   "name": "원주신협",
-   "min": 5.3,
-   "max": 5.65,
+   "name": "공주중앙신협",
+   "min": 5.22,
+   "max": 5.42,
    "avg": 5.37,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.47,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "청주행복신협",
-   "min": 5,
-   "max": 5.6,
+   "name": "대구태영신협",
+   "min": 4.98,
+   "max": 6.2,
    "avg": 5.37,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "홍주신협",
-   "min": 5.03,
-   "max": 5.92,
+   "name": "경남제일신협",
+   "min": 5.1,
+   "max": 5.9,
    "avg": 5.37,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -11177,26 +10807,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "금산비단신협",
-   "min": 5.38,
-   "max": 5.38,
-   "avg": 5.38,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "한라신협",
-   "min": 5.3,
-   "max": 5.5,
-   "avg": 5.38,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "속초농협",
    "min": 5.13,
@@ -11258,22 +10868,32 @@
   },
   {
    "sector": "신협",
-   "name": "새서울신협",
-   "min": 5.3,
+   "name": "안성신협",
+   "min": 5.28,
    "max": 5.5,
    "avg": 5.39,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "충주에덴신협",
+   "min": 5.28,
+   "max": 5.68,
+   "avg": 5.39,
+   "chg": 0.11,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "서산신협",
-   "min": 4.61,
-   "max": 5.8,
+   "name": "우리신협",
+   "min": 5.2,
+   "max": 5.5,
    "avg": 5.39,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.11,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11350,7 +10970,7 @@
    "sector": "저축은행",
    "name": "OSB저축은행",
    "min": 5.4,
-   "max": 11.07,
+   "max": 11.15,
    "avg": null,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -11358,32 +10978,72 @@
   },
   {
    "sector": "신협",
-   "name": "부산제일신협",
+   "name": "삼양신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.44,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "은곡신협",
+   "name": "소공신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "상록신협",
+   "name": "대아신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "금정신협",
+   "min": 5.3,
+   "max": 5.5,
+   "avg": 5.4,
+   "chg": 0.66,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "의정부신협",
+   "min": 5.4,
+   "max": 5.4,
+   "avg": 5.4,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "계양신협",
+   "min": 5.3,
+   "max": 5.6,
+   "avg": 5.4,
+   "chg": 0.3,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "단원신협",
+   "min": 5.4,
+   "max": 5.4,
+   "avg": 5.4,
+   "chg": 0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11398,62 +11058,82 @@
   },
   {
    "sector": "신협",
-   "name": "마루신협",
+   "name": "서충주신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "청주직지신협",
+   "min": 5.4,
+   "max": 5.4,
+   "avg": 5.4,
+   "chg": -0.16,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "고창신협",
+   "name": "한밭신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "익산믿음신협",
+   "min": 5.4,
+   "max": 5.4,
+   "avg": 5.4,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "입하신협",
+   "min": 5.4,
+   "max": 5.4,
+   "avg": 5.4,
+   "chg": -0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "여수참조은신협",
+   "name": "빛고을신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.46,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "순천제일신협",
-   "min": 5.4,
-   "max": 5.4,
+   "name": "북교신협",
+   "min": 5.1,
+   "max": 5.9,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "북광주신협",
+   "name": "새누리신협",
    "min": 5.4,
    "max": 5.4,
    "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "서대구신협",
-   "min": 5.3,
-   "max": 5.5,
-   "avg": 5.4,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11598,42 +11278,52 @@
   },
   {
    "sector": "신협",
-   "name": "도림신협",
-   "min": 5.41,
-   "max": 5.41,
+   "name": "수지신협",
+   "min": 5.3,
+   "max": 5.5,
    "avg": 5.41,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.03,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "천안신협",
-   "min": 5.32,
-   "max": 5.6,
+   "name": "진천신협",
+   "min": 5.4,
+   "max": 5.5,
    "avg": 5.41,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "서청주신협",
+   "min": 5.3,
+   "max": 5.5,
+   "avg": 5.41,
+   "chg": 0.41,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "북천안신협",
-   "min": 5.41,
-   "max": 5.41,
+   "name": "연무신협",
+   "min": 5.3,
+   "max": 5.5,
    "avg": 5.41,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.34,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "온누리신협",
-   "min": 5.16,
-   "max": 5.53,
+   "name": "내포신협",
+   "min": 5.3,
+   "max": 5.5,
    "avg": 5.41,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.09,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11698,32 +11388,12 @@
   },
   {
    "sector": "신협",
-   "name": "제물포신협",
-   "min": 5.15,
-   "max": 5.55,
+   "name": "화성한마음신협",
+   "min": 5.42,
+   "max": 5.42,
    "avg": 5.42,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "통진신협",
-   "min": 5.4,
-   "max": 5.44,
-   "avg": 5.42,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "영일만신협",
-   "min": 4.9,
-   "max": 5.6,
-   "avg": 5.42,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.02,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11798,12 +11468,12 @@
   },
   {
    "sector": "신협",
-   "name": "황등신협",
-   "min": 5.43,
-   "max": 5.43,
+   "name": "광명신협",
+   "min": 5.37,
+   "max": 5.53,
    "avg": 5.43,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11858,22 +11528,22 @@
   },
   {
    "sector": "신협",
-   "name": "화성한마음신협",
-   "min": 5.4,
+   "name": "홍성신협",
+   "min": 5.3,
    "max": 5.5,
    "avg": 5.44,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "수지신협",
-   "min": 5,
-   "max": 6.2,
+   "name": "한라신협",
+   "min": 4.9,
+   "max": 5.7,
    "avg": 5.44,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -11948,42 +11618,52 @@
   },
   {
    "sector": "신협",
-   "name": "구덕신협",
-   "min": 5.4,
-   "max": 5.5,
-   "avg": 5.45,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "춘천신협",
-   "min": 5.08,
-   "max": 6.98,
-   "avg": 5.45,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "온고을신협",
-   "min": 5.3,
+   "name": "달월신협",
+   "min": 5.1,
    "max": 5.8,
    "avg": 5.45,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.54,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "여천신협",
+   "name": "화성제일신협",
    "min": 5.45,
    "max": 5.45,
    "avg": 5.45,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.09,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "충주중앙신협",
+   "min": 5.4,
+   "max": 5.7,
+   "avg": 5.45,
+   "chg": -0.07,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "아산우리신협",
+   "min": 5.45,
+   "max": 5.45,
+   "avg": 5.45,
+   "chg": 0.45,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "순천중앙신협",
+   "min": 5.3,
+   "max": 5.8,
+   "avg": 5.45,
+   "chg": -0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -12058,42 +11738,32 @@
   },
   {
    "sector": "신협",
-   "name": "하나신협",
-   "min": 5.46,
-   "max": 5.46,
+   "name": "부산장우신협",
+   "min": 5.4,
+   "max": 5.62,
    "avg": 5.46,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.22,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "증평신협",
-   "min": 5.3,
+   "name": "칠금신협",
+   "min": 5.43,
    "max": 5.5,
    "avg": 5.46,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.01,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "청주드림신협",
-   "min": 5.3,
-   "max": 5.6,
+   "name": "신탄진신협",
+   "min": 5.2,
+   "max": 5.7,
    "avg": 5.46,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "아산신협",
-   "min": 5.3,
-   "max": 5.9,
-   "avg": 5.46,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.16,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -12157,43 +11827,23 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "교보SBI저축은행",
-   "min": 4.93,
-   "max": 8.83,
+   "sector": "신협",
+   "name": "사상신협",
+   "min": 5.15,
+   "max": 6.39,
    "avg": 5.47,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.13,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "은평제일신협",
-   "min": 5.4,
-   "max": 5.6,
+   "name": "충절로신협",
+   "min": 4.7,
+   "max": 5.8,
    "avg": 5.47,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "칠금신협",
-   "min": 5.47,
-   "max": 5.47,
-   "avg": 5.47,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "군산중앙신협",
-   "min": 5.3,
-   "max": 5.6,
-   "avg": 5.47,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.18,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -12258,23 +11908,33 @@
   },
   {
    "sector": "신협",
-   "name": "대전다온신협",
-   "min": 5.4,
-   "max": 5.6,
+   "name": "화서신협",
+   "min": 5,
+   "max": 5.75,
    "avg": 5.48,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "두암신협",
+   "name": "남청주신협",
    "min": 5.3,
-   "max": 5.5,
+   "max": 6.3,
    "avg": 5.48,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.48,
+   "refDate": "2026-12-21",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "알찬신협",
+   "min": 5.48,
+   "max": 5.48,
+   "avg": 5.48,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -12348,22 +12008,22 @@
   },
   {
    "sector": "신협",
-   "name": "목포우리신협",
-   "min": 5.4,
-   "max": 5.6,
+   "name": "평택성동신협",
+   "min": 5.49,
+   "max": 5.49,
    "avg": 5.49,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.98,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "진주가나신협",
-   "min": 5.4,
-   "max": 6,
+   "name": "북천안신협",
+   "min": 5.39,
+   "max": 5.57,
    "avg": 5.49,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -12478,192 +12138,192 @@
   },
   {
    "sector": "저축은행",
+   "name": "흥국저축은행",
+   "min": 5.5,
+   "max": 8.56,
+   "avg": 5.5,
+   "chg": 0.5,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
    "name": "오투저축은행",
    "min": 4.5,
-   "max": 9.5,
+   "max": 10,
    "avg": 5.5,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
   },
   {
+   "sector": "저축은행",
+   "name": "BNK저축은행",
+   "min": 5.5,
+   "max": 11.89,
+   "avg": 5.5,
+   "chg": 0.41,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "신협",
-   "name": "대창신협",
+   "name": "은평제일신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.03,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "화곡신협",
+   "name": "양천신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "다온신협",
+   "name": "인천중부신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "은평신협",
+   "name": "인천대건신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "부산동부신협",
+   "name": "병점신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "동부신협",
-   "min": 5.3,
-   "max": 5.67,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "경기제일신협",
+   "name": "증평신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.04,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "안성제일신협",
+   "name": "명성신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "오산신협",
-   "min": 4.84,
-   "max": 5.81,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "원당신협",
+   "name": "흥덕신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.26,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "인천치과의사신협",
+   "name": "공주신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "세종중앙신협",
+   "min": 5.5,
+   "max": 5.5,
+   "avg": 5.5,
+   "chg": 0.23,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "서원주신협",
+   "name": "중도신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "한빛신협",
+   "min": 5.5,
+   "max": 5.5,
+   "avg": 5.5,
+   "chg": 0.15,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "이원신협",
+   "name": "대전서부신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "황등신협",
+   "min": 5.5,
+   "max": 5.5,
+   "avg": 5.5,
+   "chg": 0.07,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "내포신협",
+   "name": "전주덕진신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "점진신협",
+   "name": "군산대건신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "도솔신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "금산중앙신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "우리신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.5,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -12678,92 +12338,72 @@
   },
   {
    "sector": "신협",
-   "name": "여수제일신협",
+   "name": "용해신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "목포대성신협",
+   "min": 5.5,
+   "max": 5.5,
+   "avg": 5.5,
+   "chg": 0.53,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "완도신협",
-   "min": 5.5,
-   "max": 5.5,
+   "name": "여수신협",
+   "min": 5.45,
+   "max": 5.63,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.15,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "광주신우신협",
+   "name": "대구미래신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "해남우리신협",
+   "name": "한아름신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "왜관신협",
+   "name": "울산태화신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "경산신협",
-   "min": 5.5,
-   "max": 5.5,
+   "name": "울산남부신협",
+   "min": 5.4,
+   "max": 6,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "성암신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "세림신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "새진주신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.21,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -12778,23 +12418,13 @@
   },
   {
    "sector": "신협",
-   "name": "경남고성신협",
+   "name": "거창신협",
    "min": 5.5,
    "max": 5.5,
    "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "제주Y신협",
-   "min": 5.5,
-   "max": 5.5,
-   "avg": 5.5,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -13118,22 +12748,12 @@
   },
   {
    "sector": "신협",
-   "name": "옥천신협",
-   "min": 5.3,
-   "max": 5.7,
-   "avg": 5.51,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "서신신협",
-   "min": 5.4,
+   "name": "세림신협",
+   "min": 5.5,
    "max": 5.6,
    "avg": 5.51,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.01,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13208,39 +12828,19 @@
   },
   {
    "sector": "신협",
-   "name": "부평신협",
-   "min": 5.5,
-   "max": 5.8,
+   "name": "이천신협",
+   "min": 4.8,
+   "max": 6.5,
    "avg": 5.52,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "경기광주신협",
-   "min": 5.48,
-   "max": 5.58,
-   "avg": 5.52,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "충주중앙신협",
-   "min": 5.3,
-   "max": 5.8,
-   "avg": 5.52,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 1.02,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
    "name": "선화신협",
    "min": 5.5,
-   "max": 5.6,
+   "max": 5.8,
    "avg": 5.52,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -13248,22 +12848,42 @@
   },
   {
    "sector": "신협",
-   "name": "천안서부신협",
-   "min": 5.4,
-   "max": 5.6,
+   "name": "서령신협",
+   "min": 5.21,
+   "max": 5.9,
    "avg": 5.52,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.24,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "전주동부신협",
+   "name": "인후신협",
+   "min": 5.38,
+   "max": 6.02,
+   "avg": 5.52,
+   "chg": 0.24,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "광주어룡신협",
    "min": 5.4,
+   "max": 6,
+   "avg": 5.52,
+   "chg": 0.22,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "청운신협",
+   "min": 5.1,
    "max": 5.7,
    "avg": 5.52,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.43,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13318,12 +12938,12 @@
   },
   {
    "sector": "신협",
-   "name": "경북동부신협",
+   "name": "북청주신협",
    "min": 5.3,
-   "max": 6.9,
+   "max": 5.7,
    "avg": 5.53,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13408,12 +13028,22 @@
   },
   {
    "sector": "신협",
-   "name": "금왕신협",
-   "min": 5.45,
-   "max": 6,
+   "name": "청주중부신협",
+   "min": 5.3,
+   "max": 5.7,
    "avg": 5.54,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.18,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "광주중부신협",
+   "min": 5.3,
+   "max": 5.6,
+   "avg": 5.54,
+   "chg": 0.24,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13508,52 +13138,12 @@
   },
   {
    "sector": "신협",
-   "name": "광명신협",
-   "min": 5.49,
-   "max": 5.59,
-   "avg": 5.55,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "한남신협",
-   "min": 5.35,
+   "name": "전주대건신협",
+   "min": 5.5,
    "max": 5.6,
    "avg": 5.55,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "샘신협",
-   "min": 5.3,
-   "max": 5.8,
-   "avg": 5.55,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "순천중앙신협",
-   "min": 5.3,
-   "max": 6.5,
-   "avg": 5.55,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대구대건신협",
-   "min": 5.5,
-   "max": 5.8,
-   "avg": 5.55,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.31,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13638,22 +13228,42 @@
   },
   {
    "sector": "신협",
-   "name": "청주직지신협",
+   "name": "(주)인켈신협",
    "min": 5.56,
    "max": 5.56,
    "avg": 5.56,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "영암신협",
+   "name": "속초신협",
    "min": 5.5,
-   "max": 5.7,
+   "max": 5.6,
    "avg": 5.56,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "한마음신협",
+   "min": 5.56,
+   "max": 5.56,
+   "avg": 5.56,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "꿀벌신협",
+   "min": 5.5,
+   "max": 5.8,
+   "avg": 5.56,
+   "chg": 0.35,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13708,12 +13318,42 @@
   },
   {
    "sector": "신협",
-   "name": "원주밝음신협",
-   "min": 5.4,
-   "max": 5.82,
+   "name": "제물포신협",
+   "min": 5.49,
+   "max": 5.59,
    "avg": 5.57,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.15,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "온고을신협",
+   "min": 5.4,
+   "max": 6.2,
+   "avg": 5.57,
+   "chg": 0.12,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "여수참조은신협",
+   "min": 5.3,
+   "max": 5.7,
+   "avg": 5.57,
+   "chg": 0.17,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "울산행복신협",
+   "min": 5.3,
+   "max": 5.95,
+   "avg": 5.57,
+   "chg": -0.13,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13778,22 +13418,32 @@
   },
   {
    "sector": "신협",
-   "name": "금산신협",
-   "min": 5.4,
-   "max": 5.7,
+   "name": "경기광주신협",
+   "min": 5.58,
+   "max": 5.58,
    "avg": 5.58,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "우산신협",
+   "name": "광주신우신협",
+   "min": 5.4,
+   "max": 5.7,
+   "avg": 5.58,
+   "chg": 0.08,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "목포신협",
    "min": 5.5,
    "max": 5.7,
    "avg": 5.58,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.28,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -13857,16 +13507,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "표선신협",
-   "min": 5.59,
-   "max": 5.59,
-   "avg": 5.59,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "당진축산농협",
    "min": 5.48,
@@ -13897,133 +13537,113 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "울산중앙신협",
+   "sector": "저축은행",
+   "name": "머스트삼일저축은행",
    "min": 5.6,
    "max": 5.6,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "구로신협",
+   "min": 5.6,
+   "max": 5.6,
+   "avg": 5.6,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "대관령신협",
+   "min": 5.6,
+   "max": 5.6,
+   "avg": 5.6,
+   "chg": -0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "사상신협",
-   "min": 5.28,
-   "max": 6.03,
+   "name": "청주드림신협",
+   "min": 5.6,
+   "max": 5.6,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "당감신협",
+   "name": "삼성대소신협",
    "min": 5.6,
    "max": 5.6,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "천안신협",
+   "min": 5.6,
+   "max": 5.6,
+   "avg": 5.6,
+   "chg": 0.19,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "인천중부신협",
-   "min": 5.6,
-   "max": 5.6,
+   "name": "대전YMCA신협",
+   "min": 5.5,
+   "max": 5.7,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "북원신협",
+   "name": "도솔신협",
    "min": 5.6,
    "max": 5.6,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "동청주신협",
+   "name": "삼례신협",
    "min": 5.6,
    "max": 5.6,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "김제신협",
+   "min": 5.6,
+   "max": 5.6,
+   "avg": 5.6,
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "태안신협",
+   "name": "광양신협",
    "min": 5.6,
    "max": 5.6,
    "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대천신협",
-   "min": 5.6,
-   "max": 5.6,
-   "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "여수중앙신협",
-   "min": 5.6,
-   "max": 5.6,
-   "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광주동부신협",
-   "min": 5.6,
-   "max": 5.6,
-   "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "소화신협",
-   "min": 5.6,
-   "max": 5.6,
-   "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "중앙로신협",
-   "min": 5.6,
-   "max": 5.6,
-   "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대구행복신협",
-   "min": 5.6,
-   "max": 5.6,
-   "avg": 5.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.01,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14118,22 +13738,12 @@
   },
   {
    "sector": "신협",
-   "name": "새울신협",
-   "min": 5.5,
-   "max": 5.7,
+   "name": "한우리신협",
+   "min": 5.61,
+   "max": 5.61,
    "avg": 5.61,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "광양신협",
-   "min": 5.5,
-   "max": 5.7,
-   "avg": 5.61,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.41,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14208,42 +13818,22 @@
   },
   {
    "sector": "신협",
-   "name": "한평신협",
-   "min": 5.5,
-   "max": 5.7,
-   "avg": 5.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "여흥신협",
+   "name": "평택은실신협",
    "min": 5.62,
    "max": 5.62,
    "avg": 5.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "대구칠곡신협",
-   "min": 5.5,
-   "max": 5.8,
-   "avg": 5.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "삼익신협",
-   "min": 5.3,
+   "name": "서대구신협",
+   "min": 5.4,
    "max": 5.9,
    "avg": 5.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.22,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14282,16 +13872,6 @@
    "min": 5.62,
    "max": 5.62,
    "avg": 5.62,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "부여신협",
-   "min": 5.63,
-   "max": 5.63,
-   "avg": 5.63,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -14407,14 +13987,34 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "고한신협",
-   "min": 5.64,
-   "max": 5.64,
+   "sector": "보험",
+   "name": "삼성생명",
+   "min": 4.97,
+   "max": 6.63,
    "avg": 5.64,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.12,
+   "refDate": "2026-12-21",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "구덕신협",
+   "min": 5.3,
+   "max": 6.2,
+   "avg": 5.64,
+   "chg": 0.19,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "구미신협",
+   "min": 5.6,
+   "max": 5.7,
+   "avg": 5.64,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "새마을금고",
@@ -14458,22 +14058,32 @@
   },
   {
    "sector": "신협",
-   "name": "성심신협",
+   "name": "태릉신협",
    "min": 5.5,
-   "max": 5.8,
+   "max": 5.68,
    "avg": 5.65,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "금왕신협",
+   "min": 5.65,
+   "max": 5.65,
+   "avg": 5.65,
+   "chg": 0.11,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "충절로신협",
-   "min": 5.3,
-   "max": 6.1,
+   "name": "남대전신협",
+   "min": 5.65,
+   "max": 5.65,
    "avg": 5.65,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.65,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14567,6 +14177,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "함열신협",
+   "min": 5.66,
+   "max": 5.66,
+   "avg": 5.66,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
    "sector": "농협",
    "name": "의령축협",
    "min": 5.66,
@@ -14598,12 +14218,32 @@
   },
   {
    "sector": "신협",
-   "name": "춘천와이신협",
-   "min": 5.67,
-   "max": 5.67,
+   "name": "덕양신협",
+   "min": 5.6,
+   "max": 5.9,
    "avg": 5.67,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.23,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "전주동부신협",
+   "min": 5.4,
+   "max": 5.7,
+   "avg": 5.67,
+   "chg": 0.15,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "삼익신협",
+   "min": 5.5,
+   "max": 6.3,
+   "avg": 5.67,
+   "chg": 0.05,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14648,22 +14288,52 @@
   },
   {
    "sector": "신협",
-   "name": "미소신협",
-   "min": 5.15,
-   "max": 6.2,
+   "name": "대명신협",
+   "min": 5.6,
+   "max": 5.8,
    "avg": 5.68,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "봄내신협",
-   "min": 5.5,
-   "max": 6.4,
+   "name": "충주야현신협",
+   "min": 5.41,
+   "max": 5.83,
    "avg": 5.68,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.72,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "새청주신협",
+   "min": 5.68,
+   "max": 5.68,
+   "avg": 5.68,
+   "chg": -0.19,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "호남제일신협",
+   "min": 5.6,
+   "max": 5.7,
+   "avg": 5.68,
+   "chg": -0.32,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "전주삼천신협",
+   "min": 5.5,
+   "max": 6.3,
+   "avg": 5.68,
+   "chg": -0.12,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14697,6 +14367,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "서원주신협",
+   "min": 5.69,
+   "max": 5.69,
+   "avg": 5.69,
+   "chg": 0.19,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "고경농협",
    "min": 5.4,
@@ -14727,53 +14407,63 @@
    "isNew": false
   },
   {
+   "sector": "저축은행",
+   "name": "대백저축은행",
+   "min": 5,
+   "max": 8.8,
+   "avg": 5.7,
+   "chg": 0.7,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "신협",
-   "name": "강화신협",
+   "name": "은평신협",
    "min": 5.7,
    "max": 5.7,
    "avg": 5.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "일산신협",
+   "name": "은곡신협",
    "min": 5.7,
    "max": 5.7,
    "avg": 5.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.3,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "화성우리신협",
+   "name": "오송신협",
    "min": 5.7,
    "max": 5.7,
    "avg": 5.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "군산반석신협",
+   "min": 5.7,
+   "max": 5.8,
+   "avg": 5.7,
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "으뜸신협",
-   "min": 5.5,
-   "max": 6,
+   "name": "대구칠곡신협",
+   "min": 5.7,
+   "max": 5.7,
    "avg": 5.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "전주중산신협",
-   "min": 5.5,
-   "max": 7,
-   "avg": 5.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -14781,16 +14471,6 @@
    "name": "남강신협",
    "min": 5.7,
    "max": 5.7,
-   "avg": 5.7,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "울산행복신협",
-   "min": 5.5,
-   "max": 6,
    "avg": 5.7,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -14907,36 +14587,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "송림신협",
-   "min": 5.72,
-   "max": 5.72,
-   "avg": 5.72,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "청주중부신협",
-   "min": 5.5,
-   "max": 5.8,
-   "avg": 5.72,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "무안신협",
-   "min": 5.7,
-   "max": 5.74,
-   "avg": 5.72,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "사남농협",
    "min": 5.63,
@@ -15028,13 +14678,13 @@
   },
   {
    "sector": "신협",
-   "name": "북대구신협",
-   "min": 5.3,
-   "max": 5.9,
+   "name": "남수원신협",
+   "min": 5.73,
+   "max": 5.73,
    "avg": 5.73,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -15057,6 +14707,36 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "원주밝음신협",
+   "min": 5.7,
+   "max": 5.91,
+   "avg": 5.74,
+   "chg": 0.17,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "새울신협",
+   "min": 5.7,
+   "max": 5.8,
+   "avg": 5.74,
+   "chg": 0.13,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "울산강남신협",
+   "min": 5.5,
+   "max": 6.4,
+   "avg": 5.74,
+   "chg": -0.1,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "새마을금고",
    "name": "예래동(제주)",
    "min": 5.74,
@@ -15067,33 +14747,43 @@
    "isNew": false
   },
   {
-   "sector": "보험",
-   "name": "삼성생명",
-   "min": 5.22,
-   "max": 6.88,
+   "sector": "신협",
+   "name": "전주중앙신협",
+   "min": 5.4,
+   "max": 6.8,
+   "avg": 5.75,
+   "chg": -0.12,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "교보SBI저축은행",
+   "min": 5.12,
+   "max": 9.02,
    "avg": 5.76,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.29,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "흥덕신협",
-   "min": 5.5,
-   "max": 6.15,
-   "avg": 5.76,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "군산제일신협",
-   "min": 5.72,
+   "name": "대원?신협",
+   "min": 5.6,
    "max": 5.8,
    "avg": 5.76,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.54,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "으뜸신협",
+   "min": 5.6,
+   "max": 5.8,
+   "avg": 5.76,
+   "chg": 0.06,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15128,22 +14818,22 @@
   },
   {
    "sector": "신협",
-   "name": "경동신협",
+   "name": "분당신협",
    "min": 5.7,
-   "max": 5.8,
+   "max": 5.92,
    "avg": 5.77,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "진도신협",
-   "min": 5.77,
-   "max": 5.77,
+   "name": "전주중산신협",
+   "min": 5.6,
+   "max": 6.1,
    "avg": 5.77,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.07,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15188,13 +14878,23 @@
   },
   {
    "sector": "신협",
-   "name": "대전행복신협",
-   "min": 5.4,
-   "max": 6,
+   "name": "천안서부신협",
+   "min": 5.6,
+   "max": 5.8,
    "avg": 5.78,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.26,
+   "refDate": "2026-12-21",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "타타대우상용차신협",
+   "min": 5.7,
+   "max": 5.9,
+   "avg": 5.78,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -15228,22 +14928,82 @@
   },
   {
    "sector": "보험",
-   "name": "KB손해보험",
-   "min": 5.55,
-   "max": 6.8,
-   "avg": 5.79,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "name": "교보생명",
+   "min": 5.79,
+   "max": 6.29,
+   "avg": null,
+   "chg": null,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "서인천신협",
+   "name": "울산중앙신협",
    "min": 5.7,
-   "max": 5.9,
+   "max": 5.8,
    "avg": 5.79,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.19,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "양촌신협",
+   "min": 5.79,
+   "max": 5.79,
+   "avg": 5.79,
+   "chg": 0.46,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "안성제일신협",
+   "min": 5.65,
+   "max": 6,
+   "avg": 5.79,
+   "chg": 0.29,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "미소신협",
+   "min": 5.15,
+   "max": 6.15,
+   "avg": 5.79,
+   "chg": 0.11,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "원주제일신협",
+   "min": 5.79,
+   "max": 5.79,
+   "avg": 5.79,
+   "chg": 0.69,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "군산팔마신협",
+   "min": 4.7,
+   "max": 6,
+   "avg": 5.79,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "두암신협",
+   "min": 4.8,
+   "max": 6.2,
+   "avg": 5.79,
+   "chg": 0.31,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15268,62 +15028,62 @@
   },
   {
    "sector": "신협",
-   "name": "중앙신협",
-   "min": 5.8,
-   "max": 5.8,
+   "name": "신목신협",
+   "min": 5.4,
+   "max": 6.2,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.6,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "강북신협",
+   "name": "부산동부신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.3,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "대명신협",
+   "name": "수원중앙신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "옥천신협",
+   "min": 5.8,
+   "max": 5.8,
+   "avg": 5.8,
+   "chg": 0.29,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "대관령신협",
+   "name": "국일신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "주성신협",
+   "name": "동청주신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대전중앙신협",
-   "min": 5.8,
-   "max": 5.8,
-   "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.2,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15338,19 +15098,9 @@
   },
   {
    "sector": "신협",
-   "name": "대전대덕신협",
-   "min": 5.8,
-   "max": 5.8,
-   "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
    "name": "군산월명신협",
-   "min": 5.8,
-   "max": 5.8,
+   "min": 5.7,
+   "max": 6,
    "avg": 5.8,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -15358,53 +15108,43 @@
   },
   {
    "sector": "신협",
-   "name": "전주삼천신협",
+   "name": "나주신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "입하신협",
+   "name": "대구가온신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "나주이화신협",
+   "name": "경남원광신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "신협",
-   "name": "구룡포신협",
+   "name": "동제주신협",
    "min": 5.8,
    "max": 5.8,
    "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "아주신협",
-   "min": 5.8,
-   "max": 5.8,
-   "avg": 5.8,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -15528,13 +15268,23 @@
   },
   {
    "sector": "신협",
-   "name": "신제주신협",
-   "min": 5.75,
-   "max": 5.95,
+   "name": "북원신협",
+   "min": 5.5,
+   "max": 6.51,
    "avg": 5.81,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.21,
+   "refDate": "2026-12-21",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "옥산신협",
+   "min": 5.4,
+   "max": 6.3,
+   "avg": 5.81,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -15568,12 +15318,12 @@
   },
   {
    "sector": "신협",
-   "name": "청주상당신협",
-   "min": 5.5,
-   "max": 6.1,
+   "name": "봄내신협",
+   "min": 5.55,
+   "max": 6.2,
    "avg": 5.82,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15667,13 +15417,33 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "무학신협",
-   "min": 5.4,
-   "max": 6.4,
+   "sector": "보험",
+   "name": "KB손해보험",
+   "min": 5.69,
+   "max": 6.94,
    "avg": 5.83,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.04,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "순천두레신협",
+   "min": 5.83,
+   "max": 5.83,
+   "avg": 5.83,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "비아신협",
+   "min": 5,
+   "max": 6.76,
+   "avg": 5.83,
+   "chg": 0.57,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15738,22 +15508,32 @@
   },
   {
    "sector": "신협",
-   "name": "공주중앙신협",
-   "min": 4.96,
-   "max": 7,
+   "name": "동서울신협",
+   "min": 5.5,
+   "max": 6,
    "avg": 5.84,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.03,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "울산강남신협",
-   "min": 5.3,
-   "max": 7.7,
+   "name": "대청신협",
+   "min": 5.7,
+   "max": 6,
    "avg": 5.84,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "군산제일신협",
+   "min": 5.7,
+   "max": 5.95,
+   "avg": 5.84,
+   "chg": 0.08,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15778,22 +15558,12 @@
   },
   {
    "sector": "신협",
-   "name": "분당신협",
-   "min": 5.85,
-   "max": 5.85,
+   "name": "춘천신협",
+   "min": 5.3,
+   "max": 7.16,
    "avg": 5.85,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "해제신협",
-   "min": 5.85,
-   "max": 5.85,
-   "avg": 5.85,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15848,22 +15618,12 @@
   },
   {
    "sector": "신협",
-   "name": "전주대건신협",
-   "min": 5.67,
-   "max": 5.95,
+   "name": "울주신협",
+   "min": 5.83,
+   "max": 5.99,
    "avg": 5.86,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "빛고을신협",
-   "min": 5.7,
-   "max": 6.5,
-   "avg": 5.86,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.26,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15888,32 +15648,22 @@
   },
   {
    "sector": "신협",
-   "name": "동서울신협",
-   "min": 5.8,
-   "max": 6,
+   "name": "만수중앙신협",
+   "min": 5.87,
+   "max": 5.87,
    "avg": 5.87,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 1.37,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "새청주신협",
-   "min": 5.6,
-   "max": 6,
+   "name": "청주상당신협",
+   "min": 5.7,
+   "max": 6.5,
    "avg": 5.87,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "전주중앙신협",
-   "min": 5,
-   "max": 6.51,
-   "avg": 5.87,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.05,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -15977,16 +15727,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "전주가나안신협",
-   "min": 5.7,
-   "max": 6.1,
-   "avg": 5.88,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "이동농협",
    "min": 5.76,
@@ -16005,6 +15745,16 @@
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "서울행복신협",
+   "min": 5.5,
+   "max": 5.97,
+   "avg": 5.89,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -16038,63 +15788,83 @@
   },
   {
    "sector": "신협",
-   "name": "덕양신협",
+   "name": "당산신협",
    "min": 5.9,
    "max": 5.9,
    "avg": 5.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "용인신협",
+   "min": 5.9,
+   "max": 5.9,
+   "avg": 5.9,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "서인천신협",
+   "min": 5.9,
+   "max": 5.9,
+   "avg": 5.9,
+   "chg": 0.11,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "데레사신협",
+   "name": "부천소망신협",
    "min": 5.9,
    "max": 5.9,
    "avg": 5.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "횡성신협",
+   "min": 5.9,
+   "max": 5.9,
+   "avg": 5.9,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "광주와이신협",
+   "min": 5.9,
+   "max": 5.9,
+   "avg": 5.9,
+   "chg": 0.7,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "진보신협",
+   "name": "북대구신협",
    "min": 5.9,
    "max": 5.9,
    "avg": 5.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.17,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "해성신협",
+   "name": "대구한일신협",
    "min": 5.9,
    "max": 5.9,
    "avg": 5.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대구수성신협",
-   "min": 5.9,
-   "max": 5.9,
-   "avg": 5.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "대구대서신협",
-   "min": 5.9,
-   "max": 5.9,
-   "avg": 5.9,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -16157,16 +15927,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "매괴신협",
-   "min": 5.92,
-   "max": 5.92,
-   "avg": 5.92,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "농협",
    "name": "동곡농협",
    "min": 5.92,
@@ -16178,13 +15938,23 @@
   },
   {
    "sector": "신협",
-   "name": "문창신협",
-   "min": 5.8,
-   "max": 6,
+   "name": "대전행복신협",
+   "min": 5.5,
+   "max": 6.2,
    "avg": 5.93,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.15,
+   "refDate": "2026-12-21",
    "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "용진신협",
+   "min": 5.93,
+   "max": 5.93,
+   "avg": 5.93,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "새마을금고",
@@ -16194,6 +15964,36 @@
    "avg": 5.93,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "장위신협",
+   "min": 5.95,
+   "max": 5.95,
+   "avg": 5.95,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "문창신협",
+   "min": 5.8,
+   "max": 6,
+   "avg": 5.95,
+   "chg": 0.02,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "신제주신협",
+   "min": 5.95,
+   "max": 5.95,
+   "avg": 5.95,
+   "chg": 0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16228,12 +16028,12 @@
   },
   {
    "sector": "신협",
-   "name": "서대문신협",
-   "min": 5.95,
-   "max": 6,
+   "name": "김포신협",
+   "min": 5.88,
+   "max": 6.18,
    "avg": 5.97,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": -0.21,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16258,13 +16058,13 @@
   },
   {
    "sector": "신협",
-   "name": "대전한일신협",
-   "min": 5.9,
-   "max": 6.6,
+   "name": "울산동부신협",
+   "min": 5.8,
+   "max": 6.5,
    "avg": 5.98,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -16287,16 +16087,6 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "화원신협",
-   "min": 5.8,
-   "max": 6.1,
-   "avg": 5.99,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "새마을금고",
    "name": "돌산(광주전남)",
    "min": 5.9,
@@ -16310,7 +16100,7 @@
    "sector": "저축은행",
    "name": "한국투자저축은행",
    "min": 6,
-   "max": 7.82,
+   "max": 7.93,
    "avg": null,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -16338,53 +16128,63 @@
   },
   {
    "sector": "신협",
-   "name": "호남제일신협",
+   "name": "서남신협",
    "min": 6,
    "max": 6,
    "avg": 6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "천안미소신협",
+   "min": 6,
+   "max": 6,
+   "avg": 6,
+   "chg": 0.95,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "익산신협",
+   "name": "여수제일신협",
    "min": 6,
    "max": 6,
    "avg": 6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.5,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "광주웨슬리신협",
-   "min": 5.2,
-   "max": 6.67,
+   "name": "포산신협",
+   "min": 6,
+   "max": 6,
    "avg": 6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 1.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "대정신협",
+   "name": "대구행복신협",
    "min": 6,
    "max": 6,
    "avg": 6,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "늘푸른신협",
+   "name": "성안신협",
    "min": 6,
    "max": 6,
    "avg": 6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -16487,33 +16287,23 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "한성저축은행",
-   "min": 5,
-   "max": 12,
-   "avg": 6.03,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "sector": "보험",
+   "name": "삼성화재",
+   "min": 5.23,
+   "max": 6.55,
+   "avg": 6.04,
+   "chg": -0.07,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "진부신협",
-   "min": 6.03,
-   "max": 6.03,
-   "avg": 6.03,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "보험",
-   "name": "교보생명",
-   "min": 5.8,
-   "max": 6.3,
+   "name": "구즉신협",
+   "min": 6.04,
+   "max": 6.05,
    "avg": 6.04,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.88,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16537,13 +16327,23 @@
    "isNew": false
   },
   {
-   "sector": "보험",
-   "name": "현대해상",
-   "min": 5.88,
-   "max": 6.68,
+   "sector": "신협",
+   "name": "해성신협",
+   "min": 6,
+   "max": 6.1,
    "avg": 6.05,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.15,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "늘푸른신협",
+   "min": 6,
+   "max": 6.1,
+   "avg": 6.05,
+   "chg": 0.05,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16597,6 +16397,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "용산신협",
+   "min": 6.07,
+   "max": 6.07,
+   "avg": 6.07,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
    "sector": "농협",
    "name": "서청주농협",
    "min": 6.07,
@@ -16614,6 +16424,46 @@
    "avg": 6.07,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "김포제일신협",
+   "min": 6.08,
+   "max": 6.08,
+   "avg": 6.08,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "강서신협",
+   "min": 6.1,
+   "max": 6.1,
+   "avg": 6.1,
+   "chg": -0.2,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "청주남부신협",
+   "min": 6.1,
+   "max": 6.1,
+   "avg": 6.1,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "제주신협",
+   "min": 6.1,
+   "max": 6.1,
+   "avg": 6.1,
+   "chg": 0.8,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16637,23 +16487,33 @@
    "isNew": false
   },
   {
-   "sector": "보험",
-   "name": "삼성화재",
-   "min": 5.44,
-   "max": 6.85,
+   "sector": "신협",
+   "name": "춘천와이신협",
+   "min": 5.8,
+   "max": 6.66,
    "avg": 6.11,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.44,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "신협",
-   "name": "울주신협",
-   "min": 6.12,
-   "max": 6.12,
+   "name": "제상신협",
+   "min": 5.9,
+   "max": 6.4,
+   "avg": 6.11,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "보험",
+   "name": "현대해상",
+   "min": 5.88,
+   "max": 6.68,
    "avg": 6.12,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.07,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16717,6 +16577,16 @@
    "isNew": false
   },
   {
+   "sector": "신협",
+   "name": "우산신협",
+   "min": 5.6,
+   "max": 6.8,
+   "avg": 6.15,
+   "chg": 0.57,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "남신안농협",
    "min": 6.15,
@@ -16748,12 +16618,12 @@
   },
   {
    "sector": "신협",
-   "name": "김포신협",
+   "name": "대전다온신협",
    "min": 6.18,
    "max": 6.18,
    "avg": 6.18,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.7,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16774,6 +16644,36 @@
    "avg": 6.19,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "군포신협",
+   "min": 6.2,
+   "max": 6.2,
+   "avg": 6.2,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "청주중앙신협",
+   "min": 6.2,
+   "max": 6.2,
+   "avg": 6.2,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
+  },
+  {
+   "sector": "신협",
+   "name": "구룡포신협",
+   "min": 6.2,
+   "max": 6.2,
+   "avg": 6.2,
+   "chg": 0.4,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16887,16 +16787,6 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "JT친애저축은행",
-   "min": 6.25,
-   "max": 7,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "새마을금고",
    "name": "홍은(서울)",
    "min": 6.25,
@@ -16904,6 +16794,16 @@
    "avg": 6.25,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "보험",
+   "name": "한화생명",
+   "min": 5.6,
+   "max": 6.6,
+   "avg": 6.26,
+   "chg": -0.1,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -16917,14 +16817,44 @@
    "isNew": false
   },
   {
+   "sector": "보험",
+   "name": "흥국생명",
+   "min": 5.92,
+   "max": 6.52,
+   "avg": 6.27,
+   "chg": -0.11,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "신협",
-   "name": "강서신협",
+   "name": "무안신협",
+   "min": 6.29,
+   "max": 6.29,
+   "avg": 6.29,
+   "chg": 0.57,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "세종우리신협",
+   "min": 6.09,
+   "max": 6.43,
+   "avg": 6.3,
+   "chg": -0.06,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "대구희망신협",
    "min": 6.3,
    "max": 6.3,
    "avg": 6.3,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -16978,52 +16908,42 @@
   },
   {
    "sector": "저축은행",
-   "name": "대명상호저축은행",
-   "min": 4.35,
-   "max": 13.79,
-   "avg": 6.36,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "보험",
-   "name": "한화생명",
-   "min": 5.83,
-   "max": 6.89,
-   "avg": 6.36,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "세종우리신협",
-   "min": 6.25,
-   "max": 6.52,
-   "avg": 6.36,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "보험",
-   "name": "흥국생명",
-   "min": 6.17,
-   "max": 6.77,
-   "avg": 6.38,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "name": "한성저축은행",
+   "min": 5,
+   "max": 12,
+   "avg": 6.37,
+   "chg": 0.34,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
    "sector": "저축은행",
-   "name": "대신저축은행",
-   "min": 6.45,
-   "max": 8.07,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "name": "청주저축은행",
+   "min": 4.5,
+   "max": 13,
+   "avg": 6.38,
+   "chg": -0.65,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "진주저축은행",
+   "min": 5.33,
+   "max": 10,
+   "avg": 6.43,
+   "chg": -0.17,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "신협",
+   "name": "회원신협",
+   "min": 6.1,
+   "max": 6.8,
+   "avg": 6.43,
+   "chg": 1.22,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17032,26 +16952,6 @@
    "min": 6.46,
    "max": 6.46,
    "avg": 6.46,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "동해묵호신협",
-   "min": 6.47,
-   "max": 6.47,
-   "avg": 6.47,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "신협",
-   "name": "동광신협",
-   "min": 6.5,
-   "max": 6.5,
-   "avg": 6.5,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -17067,13 +16967,23 @@
    "isNew": false
   },
   {
-   "sector": "신협",
-   "name": "창원행복신협",
+   "sector": "저축은행",
+   "name": "JT친애저축은행",
+   "min": 6.52,
+   "max": 7.27,
+   "avg": null,
+   "chg": 0.27,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "대신저축은행",
    "min": 6.59,
-   "max": 6.59,
-   "avg": 6.59,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "max": 8.21,
+   "avg": null,
+   "chg": 0.14,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17088,13 +16998,13 @@
   },
   {
    "sector": "저축은행",
-   "name": "진주저축은행",
-   "min": 5.28,
-   "max": 10,
-   "avg": 6.6,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "name": "안국저축은행",
+   "min": 6.6,
+   "max": 7.5,
+   "avg": null,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "농협",
@@ -17117,24 +17027,14 @@
    "isNew": false
   },
   {
-   "sector": "보험",
-   "name": "푸본현대생명",
-   "min": 6.04,
-   "max": 7.94,
-   "avg": 6.64,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
-   "name": "국제저축은행",
-   "min": 6.65,
-   "max": 15,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
+   "sector": "신협",
+   "name": "영월신협",
+   "min": 6.4,
+   "max": 7.2,
+   "avg": 6.62,
+   "chg": null,
+   "refDate": null,
+   "isNew": true
   },
   {
    "sector": "새마을금고",
@@ -17172,16 +17072,6 @@
    "min": 6.75,
    "max": 6.75,
    "avg": 6.75,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
-   "name": "OK저축은행",
-   "min": 2.76,
-   "max": 9.36,
-   "avg": 6.76,
    "chg": 0,
    "refDate": "2026-12-04",
    "isNew": false
@@ -17227,6 +17117,16 @@
    "isNew": false
   },
   {
+   "sector": "저축은행",
+   "name": "국제저축은행",
+   "min": 6.85,
+   "max": 15,
+   "avg": null,
+   "chg": 0.2,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
    "sector": "농협",
    "name": "남양주축산농협",
    "min": 6.86,
@@ -17237,13 +17137,13 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "대한저축은행",
-   "min": 6.9,
-   "max": 10,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "sector": "보험",
+   "name": "푸본현대생명",
+   "min": 5.47,
+   "max": 7.98,
+   "avg": 6.88,
+   "chg": 0.24,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17257,16 +17157,6 @@
    "isNew": false
   },
   {
-   "sector": "저축은행",
-   "name": "청주저축은행",
-   "min": 4.5,
-   "max": 13,
-   "avg": 7.03,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
    "sector": "새마을금고",
    "name": "영등포중앙(서울)",
    "min": 7.03,
@@ -17274,6 +17164,16 @@
    "avg": 7.03,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "대한저축은행",
+   "min": 7.05,
+   "max": 10.05,
+   "avg": null,
+   "chg": 0.15,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17294,6 +17194,16 @@
    "avg": 7.07,
    "chg": 0,
    "refDate": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
+   "name": "OK저축은행",
+   "min": 2.76,
+   "max": 9.36,
+   "avg": 7.23,
+   "chg": 0.47,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17318,12 +17228,22 @@
   },
   {
    "sector": "저축은행",
+   "name": "조흥저축은행",
+   "min": 7.66,
+   "max": 10.11,
+   "avg": 7.5,
+   "chg": -1.41,
+   "refDate": "2026-12-21",
+   "isNew": false
+  },
+  {
+   "sector": "저축은행",
    "name": "페퍼저축은행",
-   "min": 7.46,
-   "max": 9.56,
+   "min": 7.53,
+   "max": 9.63,
    "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "chg": 0.07,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17331,16 +17251,6 @@
    "name": "고려저축은행",
    "min": 7.75,
    "max": 10.75,
-   "avg": null,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
-   "name": "CK저축은행",
-   "min": 8,
-   "max": 15,
    "avg": null,
    "chg": 0,
    "refDate": "2026-12-04",
@@ -17358,22 +17268,12 @@
   },
   {
    "sector": "저축은행",
-   "name": "조흥저축은행",
-   "min": 7.66,
-   "max": 10.11,
-   "avg": 8.91,
-   "chg": 0,
-   "refDate": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "sector": "저축은행",
    "name": "동양저축은행",
-   "min": 6.76,
-   "max": 20,
-   "avg": 9.22,
-   "chg": 0,
-   "refDate": "2026-12-04",
+   "min": 8.24,
+   "max": 11.74,
+   "avg": 9.57,
+   "chg": 0.35,
+   "refDate": "2026-12-21",
    "isNew": false
   },
   {
@@ -17388,21 +17288,6 @@
   }
  ],
  "tier2Ref": {
-  "보험|KB손해보험": [
-   5.79,
-   "avg",
-   "2026-12-04"
-  ],
-  "보험|삼성화재": [
-   6.11,
-   "avg",
-   "2026-12-04"
-  ],
-  "보험|현대해상": [
-   6.05,
-   "avg",
-   "2026-12-04"
-  ],
   "저축은행|OSB저축은행": [
    5.4,
    "min",
@@ -17411,15 +17296,10 @@
   "저축은행|교보SBI저축은행": [
    5.47,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|바로저축은행": [
    5.18,
-   "avg",
-   "2026-12-04"
-  ],
-  "저축은행|유안타저축은행": [
-   5,
    "avg",
    "2026-12-04"
   ],
@@ -17431,17 +17311,17 @@
   "저축은행|국제저축은행": [
    6.65,
    "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|흥국저축은행": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|대백저축은행": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|MS저축은행": [
    5.2,
@@ -17461,27 +17341,22 @@
   "저축은행|페퍼저축은행": [
    7.46,
    "min",
-   "2026-12-04"
-  ],
-  "저축은행|CK저축은행": [
-   8,
-   "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|대명상호저축은행": [
    6.36,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|청주저축은행": [
    7.03,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|한성저축은행": [
    6.03,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|오투저축은행": [
    5.5,
@@ -17496,12 +17371,12 @@
   "저축은행|대한저축은행": [
    6.9,
    "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|동양저축은행": [
    9.22,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|센트럴저축은행": [
    4.5,
@@ -17521,7 +17396,7 @@
   "저축은행|솔브레인저축은행": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|동원제일저축은행": [
    5,
@@ -17531,47 +17406,62 @@
   "저축은행|조흥저축은행": [
    8.91,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|진주저축은행": [
    6.6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|한화생명": [
    6.36,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|에이비엘생명": [
    5.08,
    "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|삼성생명": [
    5.76,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|흥국생명": [
    6.38,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|교보생명": [
    6.04,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|동양생명": [
    5.05,
    "min",
-   "2026-12-04"
+   "2026-12-21"
+  ],
+  "보험|삼성화재": [
+   6.11,
+   "avg",
+   "2026-12-21"
+  ],
+  "보험|현대해상": [
+   6.05,
+   "avg",
+   "2026-12-21"
+  ],
+  "보험|KB손해보험": [
+   5.79,
+   "avg",
+   "2026-12-21"
   ],
   "보험|푸본현대생명": [
    6.64,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|예가람저축은행": [
    6,
@@ -17586,27 +17476,32 @@
   "저축은행|대신저축은행": [
    6.45,
    "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|IBK저축은행": [
    4.6,
    "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|BNK저축은행": [
    5.09,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "보험|농협생명": [
    5.04,
    "min",
-   "2026-12-04"
+   "2026-12-21"
+  ],
+  "보험|농협손해보험": [
+   5.36,
+   "min",
+   "2026-12-21"
   ],
   "저축은행|JT친애저축은행": [
    6.25,
    "min",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "저축은행|신한저축은행": [
    4.5,
@@ -17616,302 +17511,162 @@
   "저축은행|OK저축은행": [
    6.76,
    "avg",
-   "2026-12-04"
-  ],
-  "보험|농협손해보험": [
-   5.36,
-   "min",
-   "2026-12-04"
-  ],
-  "신협|중앙신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|대창신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|삼양신협": [
    4.96,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|은평제일신협": [
    5.47,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|신목신협": [
    5.2,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|북서울신협": [
-   4.6,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|도림신협": [
-   5.41,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|화곡신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|소공신협": [
    5.2,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|다온신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|동서울신협": [
    5.87,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|한평신협": [
-   5.62,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|서울치과의사신협": [
-   4.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|은평신협": [
    5.5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|강북신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|무학교회신협": [
-   4.7,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|동작신협": [
-   5.05,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|새서울신협": [
-   5.39,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|강서신협": [
    6.3,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|경동신협": [
-   5.77,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|관악신협": [
-   3.72,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|대방신협": [
-   5.03,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|서대문신협": [
-   5.97,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|남서울신협": [
-   5.3,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대명신협": [
    5.8,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|광희신협": [
-   4.2,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|응암동천주교회신협": [
    5.07,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|신정신협": [
-   4.9,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광안신협": [
    4.94,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|구덕신협": [
    5.45,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산진신협": [
    4.9,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|성모신협": [
-   4.7,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|구포신협": [
    4.72,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|송도신협": [
-   5.16,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산성의신협": [
    4.95,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|해운대신협": [
    4.66,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|태종대신협": [
    4.78,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산항운노조신협": [
    4.37,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|청십자신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|울산중앙신협": [
    5.6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산동부신협": [
    5.5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|부산시약사신협": [
-   4.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|사상신협": [
    5.6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산원광신협": [
    4.94,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|금정신협": [
    4.74,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|당감신협": [
-   5.6,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산장우신협": [
    5.24,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산시중앙신협": [
    5.19,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부산행복신협": [
    5.14,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|남천천신협": [
    5.34,
    "avg",
    "2026-12-04"
   ],
-  "신협|부산제일신협": [
-   5.4,
-   "avg",
-   "2026-12-04"
-  ],
   "신협|구남신협": [
    4.79,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|부산동래신협": [
-   5.12,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|제물포신협": [
    5.42,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|송림신협": [
-   5.72,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부평신협": [
    5.52,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|미추홀신협": [
-   5.1,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|김포신협": [
    6.18,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|김포한강신협": [
    4.9,
@@ -17921,67 +17676,47 @@
   "신협|가나안신협": [
    5.05,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|은곡신협": [
    5.4,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|통진신협": [
-   5.42,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|양촌신협": [
    5.33,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|달월신협": [
    4.91,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|인천중부신협": [
    5.6,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|강화신협": [
-   5.7,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|동부신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|의왕신협": [
    5.27,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|부민신협": [
-   4.95,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|덕양신협": [
    5.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|이천신협": [
    4.5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|일산신협": [
-   5.7,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|계산신협": [
    4.6,
@@ -17993,290 +17728,220 @@
    "avg",
    "2026-12-04"
   ],
-  "신협|화성우리신협": [
-   5.7,
-   "avg",
-   "2026-12-04"
-  ],
   "신협|화성한마음신협": [
    5.44,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|동수원신협": [
    5.13,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|새안양신협": [
    5.1,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|경기제일신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|경기시흥신협": [
    4.75,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|계양신협": [
    5.1,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|가평신협": [
    5.07,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|안성제일신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|경기광주신협": [
    5.52,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|평택성동신협": [
    4.51,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광명신협": [
    5.55,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|하나신협": [
    5.46,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|화성제일신협": [
    5.36,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|화서신협": [
    5.36,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|포천제일신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|여흥신협": [
-   5.62,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|숭의신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|안산신협": [
-   4.77,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|안산제일신협": [
-   5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|오산신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|남부천신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|원당신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|단원신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|미소신협": [
    5.68,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|상록신협": [
    5.4,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|인천치과의사신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북수원신협": [
    5.16,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|북인천신협": [
-   5.34,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|만수중앙신협": [
    4.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서인천신협": [
    5.79,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|분당신협": [
    5.85,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|수지신협": [
    5.44,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|원주밝음신협": [
    5.57,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|삼척신협": [
-   4.87,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|강릉신협": [
    5.18,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|원주신협": [
    5.37,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|원주제일신협": [
    5.1,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북원신협": [
    5.6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|춘천신협": [
    5.45,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|진부신협": [
-   6.03,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서원주신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|홍천신협": [
    4.37,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|춘천와이신협": [
    5.67,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대원?신협": [
    5.22,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|봄내신협": [
    5.68,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|고한신협": [
    5.64,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대관령신협": [
    5.8,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|가톨릭춘천신협": [
    4.97,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|동해묵호신협": [
-   6.47,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|관동신협": [
-   5.03,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|매괴신협": [
-   5.92,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|증평신협": [
    5.46,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|금왕신협": [
    5.54,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|옥천신협": [
    5.51,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|충주야현신협": [
    4.96,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북청주신협": [
    5.33,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|제일신협": [
    5.4,
@@ -18286,42 +17951,27 @@
   "신협|청주드림신협": [
    5.46,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|매포신협": [
-   4.7,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|성심신협": [
-   5.65,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|칠금신협": [
    5.47,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|청주상당신협": [
    5.82,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|충주중앙신협": [
    5.52,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|청주성동신협": [
-   3.9,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|청주행복신협": [
    5.37,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|오창신협": [
    6,
@@ -18331,242 +17981,207 @@
   "신협|남부신협": [
    4.8,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|창신신협": [
    5.29,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|향수신협": [
    4.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|한벌신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|충주에덴신협": [
    5.28,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|청주직지신협": [
    5.56,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|충주효성신협": [
    5.15,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|동청주신협": [
    5.6,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|마루신협": [
-   5.4,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서청주신협": [
    5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|주성신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|명성신협": [
    5.1,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|광혜원신협": [
-   4.63,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|흥덕신협": [
    5.76,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|으뜸신협": [
    5.7,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|남청주신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|청주중부신협": [
    5.72,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|제천남부신협": [
    5.29,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|이원신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|새청주신협": [
    5.87,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대전행복신협": [
    5.78,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|천안신협": [
    5.41,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|새울신협": [
    5.61,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|화지산신협": [
    5.14,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|문창신협": [
    5.93,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|금산신협": [
    5.58,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|공주중앙신협": [
    5.84,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|세종중앙신협": [
    5.27,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|세종우리신협": [
    6.36,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서산신협": [
    5.39,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|아산우리신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|신탄진신협": [
    5.3,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대전중앙신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|연무신협": [
    5.07,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|내포신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서산해누리신협": [
    4.75,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|태안신협": [
-   5.6,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|대천신협": [
-   5.6,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대전다온신협": [
    5.48,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|남대전신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대전유성신협": [
    5.11,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|한우리신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|천안미소신협": [
    5.05,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|예산신우신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|점진신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|아산미래신협": [
    5.24,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대전YMCA신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|세종신협": [
    5.27,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|선화신협": [
    5.52,
@@ -18581,252 +18196,192 @@
   "신협|홍주신협": [
    5.37,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|충절로신협": [
    5.65,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|천안중앙신협": [
    4.62,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대전한일신협": [
    5.98,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서령신협": [
    5.28,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대전교직원신협": [
-   5.1,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부여신협": [
    5.63,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대전대덕신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|도솔신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|예산중부신협": [
    5.07,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|금산중앙신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|구봉신협": [
    5.29,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대사신협": [
    4.86,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|신탄제일신협": [
    4.84,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|천안서부신협": [
    5.52,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서해중앙신협": [
    5.15,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|아산신협": [
    5.46,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|금산비단신협": [
-   5.38,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북천안신협": [
    5.41,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|둔산신협": [
    4.7,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|천안제일신협": [
    5.06,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|한빛신협": [
    5.35,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|한남신협": [
-   5.55,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|구즉신협": [
    5.16,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대전충남치과의사신협": [
-   4.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대전온누리신협": [
    5.23,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|이리신협": [
    5.26,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주중앙신협": [
    5.87,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주성가신협": [
    5.34,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주대건신협": [
    5.86,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|여산일심신협": [
-   5.27,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|부안신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|우리신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|황등신협": [
    5.43,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|노송신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주중산신협": [
    5.7,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|전주가나안신협": [
-   5.88,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|김제신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|온누리신협": [
    5.41,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|온고을신협": [
    5.45,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|고창신협": [
-   5.4,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|예수병원신협": [
-   4.93,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|호남제일신협": [
    6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|군산대건신협": [
    5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|이리주현신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주파티마신협": [
    5.11,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|익산신협": [
-   6,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주상진신협": [
    5.08,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주동부신협": [
    5.52,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|군산해성신협": [
    5.11,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|군산월명신협": [
    5.8,
@@ -18836,12 +18391,12 @@
   "신협|군산제일신협": [
    5.76,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|군산반석신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|양우신협": [
    5.5,
@@ -18851,477 +18406,332 @@
   "신협|전주개인택시신협": [
    4.67,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서신신협": [
    5.51,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|군산중앙신협": [
-   5.47,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|전주삼천신협": [
    5.8,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|인후신협": [
    5.28,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|송천신협": [
-   5,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|진도신협": [
-   5.77,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|강진신협": [
    5.07,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|밀알신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주와이신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|방림신협": [
    5.04,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|입하신협": [
    5.8,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주중부신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|완도제일신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|해남신협": [
    5.18,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북동신협": [
    4.92,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|샘신협": [
    5.55,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주중앙신협": [
    5.08,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|계림신협": [
-   5.1,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|녹동신협": [
-   4.77,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|조성신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|여수제일신협": [
    5.5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|보성신협": [
-   5.22,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|영암신협": [
    5.56,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|완도신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|여수중앙신협": [
-   5.6,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주원광신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|남광주신협": [
    4.86,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|꿀벌신협": [
    5.21,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|목포대성신협": [
    4.97,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주웨슬리신협": [
    6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|양동행복신협": [
    4.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서광신협": [
    4.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|영광함평신협": [
    5.33,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|중흥신협": [
    5.16,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|순천중앙신협": [
    5.55,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|화순신협": [
    5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|빛고을신협": [
    5.86,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주신우신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주신안신협": [
    5.27,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|목포신협": [
    5.3,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|나주이화신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|두암신협": [
    5.48,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|무안신협": [
    5.72,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주동부신협": [
    5.6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주우리신협": [
    5.26,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|광주충장신협": [
-   5.03,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|해남우리신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|여수참조은신협": [
    5.4,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|해제신협": [
-   5.85,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|순천제일신협": [
-   5.4,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북광주신협": [
    5.4,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주하남신협": [
    5.19,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|장성신협": [
    4.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주개인택시신협": [
    5.23,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|장성우리신협": [
-   5.3,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|목포우리신협": [
-   5.49,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|쌍봉신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|담양한빛신협": [
    5.15,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|여수신협": [
    5.35,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주문화신협": [
    4.8,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주어룡신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|우산신협": [
    5.58,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광양신협": [
    5.61,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|광주미래신협": [
    5.07,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|조선대학교신협": [
    5.1,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|여천신협": [
-   5.45,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|비아신협": [
    5.26,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|데레사신협": [
-   5.9,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|청운신협": [
    5.09,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|안강신협": [
    5.2,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대구칠곡신협": [
    5.62,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|왜관신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|북대구신협": [
    5.73,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|영주영남신협": [
    5.24,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|포항신협": [
    5.11,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|김천신협": [
    5.24,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|감포신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|서대구신협": [
    5.4,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|경산신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|진보신협": [
-   5.9,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|대경신협": [
-   5.3,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|안동행복신협": [
    5.3,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|삼익신협": [
    5.62,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|경북동부신협": [
    5.53,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|소화신협": [
-   5.6,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|구룡포신협": [
    5.8,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|경북오천신협": [
    5.18,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|동촌신협": [
-   5.11,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|화원신협": [
    5.99,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|영남대학교의료원신협": [
-   5.1,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|중앙로신협": [
    5.6,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|보현사신협": [
-   5.2,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|영일만신협": [
    5.42,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대동신협": [
-   4.9,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|풍천신협": [
    5.3,
@@ -19331,97 +18741,67 @@
   "신협|해성신협": [
    5.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대구성서신협": [
    5.02,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|새누리신협": [
    5.32,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|포산신협": [
    4.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|달구벌신협": [
    5.08,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대구행복신협": [
    5.6,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|성암신협": [
    5.5,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대구수성신협": [
-   5.9,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대구대건신협": [
    5.55,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|세림신협": [
    5.5,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|팔공신협": [
    5.15,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|대구대서신협": [
    5.9,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|울산남부신협": [
    5.29,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|장승포신협": [
-   4.83,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|아주신협": [
-   5.8,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|거제중앙신협": [
-   5.1,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|새진주신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|진주가나신협": [
-   5.49,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|미리벌신협": [
    4.79,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|창원늘푸른신협": [
    5.5,
@@ -19431,7 +18811,7 @@
   "신협|무학신협": [
    5.83,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|남강신협": [
    5.7,
@@ -19441,12 +18821,12 @@
   "신협|울주신협": [
    6.12,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|경남중앙신협": [
    5.06,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|진주중앙신협": [
    4.8,
@@ -19456,107 +18836,42 @@
   "신협|회원신협": [
    5.21,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|경남고성신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|비사벌신협": [
-   4.62,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|창원행복신협": [
-   6.59,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|울산강남신협": [
    5.84,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|경남마산신협": [
-   5.3,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|울산행복신협": [
    5.7,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|제주중앙신협": [
-   4.24,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|한라신협": [
    5.38,
    "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|제주신협": [
    5.3,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|표선신협": [
-   5.59,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|제민신협": [
    5.02,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|대정신협": [
-   6,
-   "avg",
-   "2026-12-04"
-  ],
-  "신협|제주Y신협": [
-   5.5,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|신제주신협": [
    5.81,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|삼다신협": [
-   5.32,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "신협|늘푸른신협": [
    6,
    "avg",
-   "2026-12-04"
-  ],
-  "신협|동광신협": [
-   6.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|도계농협": [
-   4.82,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|동해삼척태백축산농협": [
-   5.89,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|삼척농협": [
-   5.27,
-   "avg",
-   "2026-12-04"
+   "2026-12-21"
   ],
   "농협|동해농협": [
    5.34,
@@ -19565,26 +18880,6 @@
   ],
   "농협|묵호농협": [
    5.3,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|거진농협": [
-   7.07,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|고성축산농협(강원)": [
-   6.75,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|금강농협": [
-   6.22,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|토성농협": [
-   5.8,
    "avg",
    "2026-12-04"
   ],
@@ -19613,33 +18908,38 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|남원주농협": [
-   5.55,
+  "농협|거진농협": [
+   7.07,
    "avg",
    "2026-12-04"
   ],
-  "농협|문막농협": [
-   4.6,
+  "농협|고성축산농협(강원)": [
+   6.75,
    "avg",
    "2026-12-04"
   ],
-  "농협|원주농협": [
-   4.96,
+  "농협|금강농협": [
+   6.22,
    "avg",
    "2026-12-04"
   ],
-  "농협|원주원예농협": [
-   5,
+  "농협|토성농협": [
+   5.8,
    "avg",
    "2026-12-04"
   ],
-  "농협|판부농협": [
-   5.6,
+  "농협|도계농협": [
+   4.82,
    "avg",
    "2026-12-04"
   ],
-  "농협|영월농협": [
-   5.32,
+  "농협|동해삼척태백축산농협": [
+   5.89,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|삼척농협": [
+   5.27,
    "avg",
    "2026-12-04"
   ],
@@ -19663,8 +18963,38 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|영월농협": [
+   5.32,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|양구군농협": [
    5.49,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|남원주농협": [
+   5.55,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|문막농협": [
+   4.6,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|원주농협": [
+   4.96,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|원주원예농협": [
+   5,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|판부농협": [
+   5.6,
    "avg",
    "2026-12-04"
   ],
@@ -19718,6 +19048,11 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|속초농협": [
+   5.38,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|대관령농협": [
    6.05,
    "avg",
@@ -19725,6 +19060,16 @@
   ],
   "농협|평창영월정선축산농협": [
    5.1,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|간동농협": [
+   6.32,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|화천농협": [
+   4.85,
    "avg",
    "2026-12-04"
   ],
@@ -19753,23 +19098,8 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|간동농협": [
-   6.32,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|화천농협": [
-   4.85,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|둔내농협": [
    4.41,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|속초농협": [
-   5.38,
    "avg",
    "2026-12-04"
   ],
@@ -19923,6 +19253,11 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|북시흥농협": [
+   4.81,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|군자농협": [
    4.81,
    "avg",
@@ -19985,11 +19320,6 @@
   ],
   "농협|회천농협(경기)": [
    5.42,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|북시흥농협": [
-   4.81,
    "avg",
    "2026-12-04"
   ],
@@ -20073,16 +19403,6 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|양주축산농협": [
-   5.45,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|의정부농협": [
-   4.89,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|대월농협": [
    5.63,
    "avg",
@@ -20120,6 +19440,16 @@
   ],
   "농협|이천축산농협": [
    5.53,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|양주축산농협": [
+   5.45,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|의정부농협": [
+   4.89,
    "avg",
    "2026-12-04"
   ],
@@ -20398,11 +19728,6 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|산청군농협": [
-   5.04,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|상북농협": [
    5.32,
    "avg",
@@ -20425,6 +19750,11 @@
   ],
   "농협|하북농협": [
    4.82,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|산청군농협": [
+   5.04,
    "avg",
    "2026-12-04"
   ],
@@ -20573,11 +19903,6 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|진주축산농협": [
-   4.77,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|하동금오농협": [
    4.56,
    "avg",
@@ -20585,6 +19910,11 @@
   ],
   "농협|하동축산농협": [
    5.2,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|진주축산농협": [
+   4.77,
    "avg",
    "2026-12-04"
   ],
@@ -20600,16 +19930,6 @@
   ],
   "농협|함안축산농협": [
    5.29,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|진해농협": [
-   4.46,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|창원원예농협": [
-   4.55,
    "avg",
    "2026-12-04"
   ],
@@ -20635,6 +19955,16 @@
   ],
   "농협|함양산청축협": [
    5.36,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|진해농협": [
+   4.46,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|창원원예농협": [
+   4.55,
    "avg",
    "2026-12-04"
   ],
@@ -20718,6 +20048,36 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|경주농협": [
+   5.06,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|경주월성농협": [
+   5.03,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|경주축산농협": [
+   5.21,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|불국사농협": [
+   5.14,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|안강농협": [
+   4.7,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|현곡농협": [
+   5.47,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|김천농협": [
    4.75,
    "avg",
@@ -20785,36 +20145,6 @@
   ],
   "농협|봉화농협": [
    4.39,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|경주농협": [
-   5.06,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|경주월성농협": [
-   5.03,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|경주축산농협": [
-   5.21,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|불국사농협": [
-   5.14,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|안강농협": [
-   4.7,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|현곡농협": [
-   5.47,
    "avg",
    "2026-12-04"
   ],
@@ -20898,6 +20228,26 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|안정농협": [
+   4.3,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|영주농협": [
+   4.42,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|영주축산농협": [
+   5.49,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|풍기농협": [
+   4.33,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|고경농협": [
    5.69,
    "avg",
@@ -20935,26 +20285,6 @@
   ],
   "농협|지보농협": [
    5,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|안정농협": [
-   4.3,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|영주농협": [
-   4.42,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|영주축산농협": [
-   5.49,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|풍기농협": [
-   4.33,
    "avg",
    "2026-12-04"
   ],
@@ -21015,6 +20345,41 @@
   ],
   "농협|왜관농협": [
    5.36,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|남포항농협": [
+   5.37,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|신포항농협": [
+   4.9,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|오천농협": [
+   5.27,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|장기농협": [
+   5.35,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|포항농협": [
+   4.95,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|포항축산농협": [
+   4.4,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|흥해농협": [
+   4.85,
    "avg",
    "2026-12-04"
   ],
@@ -21103,41 +20468,6 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|남포항농협": [
-   5.37,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|신포항농협": [
-   4.9,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|오천농협": [
-   5.27,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|장기농협": [
-   5.35,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|포항농협": [
-   4.95,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|포항축산농협": [
-   4.4,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|흥해농협": [
-   4.85,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|공산농협(대구)": [
    4.69,
    "avg",
@@ -21180,11 +20510,6 @@
   ],
   "농협|칠곡농협": [
    5.05,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|하남농협(광주)": [
-   4.81,
    "avg",
    "2026-12-04"
   ],
@@ -21238,6 +20563,11 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|하남농협(광주)": [
+   4.81,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|동부산농협": [
    5.72,
    "avg",
@@ -21283,6 +20613,61 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|강남농협": [
+   5.18,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|북서울농협": [
+   4.58,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|서서울농협": [
+   5.1,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|서울강동농협": [
+   4.98,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|서울강서농협": [
+   4.5,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|서울경서농협": [
+   5.12,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|서울서남부농협": [
+   4.5,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|서울우유농협": [
+   5.24,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|송파농협": [
+   5,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|중앙농협(서울)": [
+   4.92,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|회덕농협": [
+   4.54,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|강동농협": [
    5.28,
    "avg",
@@ -21310,11 +20695,6 @@
   ],
   "농협|중울산농협": [
    4.56,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|회덕농협": [
-   4.54,
    "avg",
    "2026-12-04"
   ],
@@ -21365,6 +20745,21 @@
   ],
   "농협|백령농협": [
    4.9,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|한국양계농협": [
+   5,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|한국양봉농협": [
+   4.81,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|한국양토양록농협": [
+   5.02,
    "avg",
    "2026-12-04"
   ],
@@ -21478,26 +20873,6 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|금성농협(전남)": [
-   6.1,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|담양축산농협": [
-   5.69,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|봉산농협": [
-   5.39,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|수북농협": [
-   6.2,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|공산농협(전남)": [
    5.5,
    "avg",
@@ -21548,6 +20923,26 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|금성농협(전남)": [
+   6.1,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|담양축산농협": [
+   5.69,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|봉산농협": [
+   5.39,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|수북농협": [
+   6.2,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|목포농협": [
    5.86,
    "avg",
@@ -21560,56 +20955,6 @@
   ],
   "농협|일로농협": [
    4.8,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|강남농협": [
-   5.18,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|북서울농협": [
-   4.58,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|서서울농협": [
-   5.1,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|서울강동농협": [
-   4.98,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|서울강서농협": [
-   4.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|서울경서농협": [
-   5.12,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|서울서남부농협": [
-   4.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|서울우유농협": [
-   5.24,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|송파농협": [
-   5,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|중앙농협(서울)": [
-   4.92,
    "avg",
    "2026-12-04"
   ],
@@ -21653,23 +20998,13 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|한국양계농협": [
-   5,
+  "농협|여수농협": [
+   5.86,
    "avg",
    "2026-12-04"
   ],
-  "농협|한국양봉농협": [
-   4.81,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|한국양토양록농협": [
-   5.02,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|완도농협": [
-   4.89,
+  "농협|여천농협": [
+   4.7,
    "avg",
    "2026-12-04"
   ],
@@ -21703,6 +21038,11 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|완도농협": [
+   4.89,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|백양사농협": [
    4.55,
    "avg",
@@ -21723,6 +21063,16 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|장흥축산농협": [
+   4.79,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|정남진장흥농협": [
+   5.22,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|서진도농협": [
    4.96,
    "avg",
@@ -21733,13 +21083,13 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|장흥축산농협": [
-   4.79,
+  "농협|땅끝농협": [
+   4.74,
    "avg",
    "2026-12-04"
   ],
-  "농협|정남진장흥농협": [
-   5.22,
+  "농협|현산농협": [
+   4.3,
    "avg",
    "2026-12-04"
   ],
@@ -21758,13 +21108,18 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|땅끝농협": [
-   4.74,
+  "농협|능주농협": [
+   5.31,
    "avg",
    "2026-12-04"
   ],
-  "농협|현산농협": [
-   4.3,
+  "농협|동복농협": [
+   5.17,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|화순농협": [
+   5.54,
    "avg",
    "2026-12-04"
   ],
@@ -21780,21 +21135,6 @@
   ],
   "농협|흥덕농협": [
    4.59,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|능주농협": [
-   5.31,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|동복농협": [
-   5.17,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|화순농협": [
-   5.54,
    "avg",
    "2026-12-04"
   ],
@@ -21815,41 +21155,6 @@
   ],
   "농협|옥산농협(전북)": [
    5.72,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|공덕농협": [
-   6.6,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|김제원예농협": [
-   4.5,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|백산농협": [
-   4.92,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|여수농협": [
-   5.86,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|여천농협": [
-   4.7,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|구천동농협": [
-   4.9,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|무주농협": [
-   5.54,
    "avg",
    "2026-12-04"
   ],
@@ -21875,6 +21180,31 @@
   ],
   "농협|춘향골농협": [
    6.59,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|공덕농협": [
+   6.6,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|김제원예농협": [
+   4.5,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|백산농협": [
+   4.92,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|구천동농협": [
+   4.9,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|무주농협": [
+   5.54,
    "avg",
    "2026-12-04"
   ],
@@ -21933,56 +21263,6 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|오수관촌농협": [
-   4.73,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|임실농협": [
-   4.75,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|장계농협": [
-   5.39,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|북전주농협": [
-   5.06,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|전주김제완주축협": [
-   4.96,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|전주농협": [
-   5.09,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|샘골농협": [
-   5.1,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|신태인농협": [
-   4.3,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|정읍농협": [
-   4.83,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|정읍원예농협": [
-   4.8,
-   "avg",
-   "2026-12-04"
-  ],
   "농협|금마농협(전북)": [
    4.8,
    "avg",
@@ -22033,6 +21313,61 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|오수관촌농협": [
+   4.73,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|임실농협": [
+   4.75,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|장계농협": [
+   5.39,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|북전주농협": [
+   5.06,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|전주김제완주축협": [
+   4.96,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|전주농협": [
+   5.09,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|샘골농협": [
+   5.1,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|신태인농협": [
+   4.3,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|정읍농협": [
+   4.83,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|정읍원예농협": [
+   4.8,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|황등농협": [
+   4.78,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|무진장축산농협": [
    4.85,
    "avg",
@@ -22065,26 +21400,6 @@
   ],
   "농협|효돈농협": [
    5.27,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|제주시농협": [
-   5.3,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|제주양돈농협": [
-   5.14,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|제주축산농협": [
-   5.63,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|함덕농협": [
-   5.2,
    "avg",
    "2026-12-04"
   ],
@@ -22123,8 +21438,33 @@
    "avg",
    "2026-12-04"
   ],
-  "농협|황등농협": [
-   4.78,
+  "농협|제주시농협": [
+   5.3,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|제주양돈농협": [
+   5.14,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|제주축산농협": [
+   5.63,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|함덕농협": [
+   5.2,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|만인산농협": [
+   6.19,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|진산농협": [
+   5.6,
    "avg",
    "2026-12-04"
   ],
@@ -22288,6 +21628,31 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|둔포농협": [
+   5.98,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|배방농협": [
+   5.03,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|아산원예농협": [
+   5.36,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|아산축산농협": [
+   5.02,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|온양농협(충남)": [
+   5.4,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|삽교농협": [
    5,
    "avg",
@@ -22315,31 +21680,6 @@
   ],
   "농협|예산축산농협": [
    5.43,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|둔포농협": [
-   5.98,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|배방농협": [
-   5.03,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|아산원예농협": [
-   5.36,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|아산축산농협": [
-   5.02,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|온양농협(충남)": [
-   5.4,
    "avg",
    "2026-12-04"
   ],
@@ -22403,6 +21743,11 @@
    "avg",
    "2026-12-04"
   ],
+  "농협|충북인삼농협": [
+   5.49,
+   "avg",
+   "2026-12-04"
+  ],
   "농협|결성농협": [
    5.1,
    "avg",
@@ -22420,21 +21765,6 @@
   ],
   "농협|홍성축협": [
    6.2,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|만인산농협": [
-   6.19,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|진산농협": [
-   5.6,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|충북인삼농협": [
-   5.49,
    "avg",
    "2026-12-04"
   ],
@@ -22460,6 +21790,31 @@
   ],
   "농협|청산농협": [
    4.4,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|금왕농협": [
+   6.2,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|대소농협": [
+   5.52,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|삼성농협": [
+   4.48,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|음성농협": [
+   5.32,
+   "avg",
+   "2026-12-04"
+  ],
+  "농협|음성축산농협": [
+   4.94,
    "avg",
    "2026-12-04"
   ],
@@ -22510,31 +21865,6 @@
   ],
   "농협|진천축산농협": [
    4.9,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|금왕농협": [
-   6.2,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|대소농협": [
-   5.52,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|삼성농협": [
-   4.48,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|음성농협": [
-   5.32,
-   "avg",
-   "2026-12-04"
-  ],
-  "농협|음성축산농협": [
-   4.94,
    "avg",
    "2026-12-04"
   ],
